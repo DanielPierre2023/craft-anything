@@ -80,8 +80,10 @@ third-party files or assets are included.
 
 ## App icon (`assets/app-icon/`)
 
-An original icon made for ADD Craft by ADD Individual Solutions Ltd, under the repository's
-MIT OR Apache-2.0 license. See `assets/app-icon/README.md`.
+The ADD brand mark, made for ADD Craft by ADD Individual Solutions Ltd. Its letters are glyph
+outlines from Fraunces (© 2020 The Fraunces Project Authors, SIL Open Font License 1.1,
+github.com/undercasetype/Fraunces), converted to paths; no font file is bundled. See
+`assets/app-icon/README.md`.
 
 ## Optional build-time fonts
 
