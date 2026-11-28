@@ -1,0 +1,1505 @@
+# ro: original Romanian UI translations (formal address). Licensed MIT OR Apache-2.0.
+# UTF-8: English source<TAB>translation. Keep placeholders and escapes intact.
+Default (its own settings)	Implicit (setările proprii)
+OpenCode default	Implicit OpenCode
+Model default	Implicit pentru model
+Thinking depth	Profunzimea gândirii
+OpenCode model	Model OpenCode
+Remote program	Program la distanță
+Reload models	Reîncărcați modelele
+Apply	Aplicați
+No chat models are visible in {agent}. Check its setup, then reload.	În {agent} nu se vede niciun model de chat. Verificați configurarea, apoi reîncărcați.
+The saved model is no longer visible. Choose another model or the {agent} default.	Modelul salvat nu mai este vizibil. Alegeți alt model sau valoarea implicită din {agent}.
+OpenCode has no visible chat models. Connect a provider in OpenCode, then reload.	OpenCode nu are modele de chat vizibile. Conectați un furnizor în OpenCode, apoi reîncărcați.
+The saved model is no longer visible. Choose another model or the OpenCode default.	Modelul salvat nu mai este vizibil. Alegeți alt model sau valoarea implicită din OpenCode.
+The saved thinking depth is unavailable for this model. Choose its default or an offered depth.	Profunzimea de gândire salvată nu este disponibilă pentru acest model. Alegeți valoarea implicită sau o profunzime oferită.
+List an agent's models	Listați modelele unui agent
+Choose an agent's model and thinking	Alegeți modelul și gândirea unui agent
+ GB	 GB
+ and {n} more	 și încă {n}
+ {ascii}	 {ascii}
+ · ${c:.2}	 · ${c:.2}
+ · ssh {h}	 · ssh {h}
+(1 picture attached)	(1 imagine atașată)
+({n} pictures attached)	({n} imagini atașate)
+, ${c:.4}	, ${c:.4}
+.NET application graph	Graful aplicației .NET
+.NET apps	Aplicații .NET
+.NET assembly overview	Prezentarea ansamblului .NET
+.NET native calls	Apeluri native .NET
+.NET types and methods	Tipuri și metode .NET
+/btw {}	/btw {}
+0x… or number	0x… sau număr
+A .NET program (C#, F# or VB)	Un program .NET (C#, F# sau VB)
+A DOS program	Un program DOS
+A Java program	Un program Java
+A Linux (or Unix) program	Un program Linux (sau Unix)
+A Mac or iPhone program	Un program Mac sau iPhone
+A SQLite database (how an app stores its data)	O bază de date SQLite (cum își stochează datele o aplicație)
+A WebAssembly module (code that runs in a browser)	Un modul WebAssembly (cod care rulează într-un browser)
+A Windows program	Un program Windows
+A ZIP archive	O arhivă ZIP
+A bundle of ready-made code that many programs share.	Un pachet de cod gata făcut, folosit de multe programe.
+A coding agent such as Claude Code builds it, and an AI answers your questions in plain words. Change this any time in Settings → AI.	Un agent de programare precum Claude Code îl construiește, iar o AI vă răspunde la întrebări în cuvinte simple. Puteți schimba oricând în Setări → AI.
+A command's output shows here when it finishes.	Rezultatul unei comenzi apare aici când se termină.
+A copy to try something else from here.	O copie, pentru a încerca altceva de aici.
+A file of machine code that a computer can run directly, like an .exe or an app.	Un fișier cu cod mașină pe care un calculator îl poate rula direct, ca un .exe sau o aplicație.
+A file that a computer can run as a program.	Un fișier pe care un calculator îl poate rula ca program.
+A file that links packed web code back to the original, readable source files.	Un fișier care leagă codul web împachetat de fișierele sursă originale, lizibile.
+A file we don't recognise yet	Un fișier pe care încă nu îl recunoaștem
+A first look at a file you're unsure about, without running it.	O primă privire asupra unui fișier de care nu sunteți sigur, fără a-l rula.
+A folder	Un dosar
+A folder has no bytes of its own	Un dosar nu are octeți proprii
+A free reverse-engineering tool from the NSA. Deep mode uses it for extra detail; Clean room mode never does.	Un instrument gratuit de inginerie inversă de la NSA. Modul Aprofundat îl folosește pentru detalii suplimentare; modul Cameră curată nu îl folosește niciodată.
+A frozen copy (recommended)	O copie înghețată (recomandat)
+A frozen copy takes {size}. That's a lot of space: a light copy takes {light}.	O copie înghețată ocupă {size}. Este mult spațiu: o copie ușoară ocupă {light}.
+A frozen copy takes {size}; a light copy takes {light}.	O copie înghețată ocupă {size}; o copie ușoară ocupă {light}.
+A game	Un joc
+A game's files	Fișierele unui joc
+A light copy	O copie ușoară
+A locked room for running a program so it can't touch the rest of your computer.	O cameră închisă în care rulează un program, ca să nu poată atinge restul calculatorului.
+A map of which functions call which other functions.	O hartă a funcțiilor care apelează alte funcții.
+A name the program's author gave to a function or variable that survived in the file.	Un nume dat de autorul programului unei funcții sau variabile, care a rămas în fișier.
+A named piece of a program that does one job, like "add two numbers" or "save the file".	O parte cu nume a unui program, care face un singur lucru, ca „adună două numere” sau „salvează fișierul”.
+A number that says where something is in a program's memory, like a house number.	Un număr care spune unde se află ceva în memoria unui program, ca un număr de casă.
+A piece of text stored inside a program, like a message, a web address or a file name.	Un text stocat într-un program, ca un mesaj, o adresă web sau un nume de fișier.
+A program, an app bundle, an APK, a JavaScript bundle, a folder… or drop it on the window.	Un program, un pachet de aplicație, un APK, un pachet JavaScript, un dosar… sau trageți-l pe fereastră.
+A recording of network traffic	O înregistrare a traficului de rețea
+A region of a program as it sits in memory while running.	O zonă a unui program, așa cum stă în memorie în timpul rulării.
+A region of a program file with one purpose: code, text, pictures, settings.	O zonă a unui fișier de program cu un singur rol: cod, text, imagini, setări.
+A rule of thumb. Usually right, sometimes wrong, so we label the result as a best guess.	O regulă practică. De obicei corectă, uneori greșită, așa că marcăm rezultatul ca estimare.
+A saved, checkable record of something we found, with how sure we are and where we found it.	O înregistrare salvată și verificabilă a ceva ce am găsit, cu cât de siguri suntem și unde am găsit-o.
+A script or web page	Un script sau o pagină web
+A set of commands a program offers to other programs.	Un set de comenzi pe care un program le oferă altor programe.
+A simple snake game	Un joc simplu cu șarpe
+A small download (under 200 MB). Free, no account needed.	O descărcare mică (sub 200 MB). Gratuit, fără cont.
+A small file that lists what an app is called, what it needs and what it's allowed to do.	Un fișier mic care spune cum se numește o aplicație, de ce are nevoie și ce are voie să facă.
+A smart contract (EVM bytecode)	Un contract inteligent (bytecode EVM)
+A way of writing bytes as two-character codes (00 to FF). The rawest view of a file.	Un mod de a scrie octeții ca coduri din două caractere (00 până la FF). Cea mai brută vedere a unui fișier.
+A way to build desktop apps out of web pages. The app is basically a website with its own browser.	Un mod de a construi aplicații desktop din pagini web. Aplicația este practic un site cu propriul browser.
+A website	Un site web
+A website for my bakery	Un site pentru brutăria mea
+AI	AI
+AI cost	Cost AI
+AI cost (estimate)	Cost AI (estimare)
+AI cost (part estimate)	Cost AI (parțial estimat)
+AI model file	Fișier de model AI
+AI name	Nume AI
+AI use this session	Utilizare AI în această sesiune
+API boundary	Limită API
+API key	Cheie API
+API key (stored in your system keychain)	Cheie API (stocată în portchei-ul sistemului)
+API key, if it needs one	Cheie API, dacă are nevoie de una
+About 10 GB. Free for personal use with a Unity account.	Aproximativ 10 GB. Gratuit pentru uz personal, cu un cont Unity.
+About 60 GB, an Epic Games account, and Visual Studio's C++ tools.	Aproximativ 60 GB, un cont Epic Games și instrumentele C++ din Visual Studio.
+Add	Adăugați
+Add Visual Studio's C++ tools	Adăugați instrumentele C++ din Visual Studio
+Add a brain	Adăugați un creier
+Add a fal.ai key	Adăugați o cheie fal.ai
+Add a folder…	Adăugați un dosar…
+Add a plugin	Adăugați un plugin
+Add an AI brain and I'll read this evidence for you, answer follow-up questions and point at the proof.	Adăugați un creier AI și voi citi aceste dovezi pentru dvs., voi răspunde la întrebări suplimentare și voi arăta dovada.
+Add an AI by its address	Adăugați o AI după adresă
+Add another	Adăugați încă unul
+Add it again, to choose another account's folder for it.	Adăugați-l din nou, pentru a alege dosarul altui cont.
+Add more info. The builder reads it at its next step.	Adăugați mai multe informații. Constructorul le citește la pasul următor.
+Add pictures	Adăugați imagini
+Add pictures of the original	Adăugați imagini ale originalului
+Add pictures of the original (optional: screenshots help it look right)	Adăugați imagini ale originalului (opțional: capturile de ecran îl ajută să arate corect)
+Add to a running build	Adăugați la o construire în curs
+Added	Adăugat
+Added {n} picture(s). The builder uses them from your next change.	Ați adăugat {n} imagine(i). Constructorul le folosește de la următoarea modificare.
+Address to file offset	De la adresă la poziția în fișier
+Adds its decompiler to Deep mode. ADD Craft can download and set it up for you.	Adaugă decompilatorul său în modul Aprofundat. ADD Craft îl poate descărca și configura pentru dvs.
+Advanced	Avansat
+After installing one, look for it again.	După ce instalați unul, căutați-l din nou.
+Agent	Agent
+Allow generated assets	Permiteți resurse generate
+Allow once	Permiteți o dată
+Allowed for this project	Permis pentru acest proiect
+Allowed for this project.	Permis pentru acest proiect.
+Allowed in	Permis în
+Allowed once	Permis o dată
+Allowed once.	Permis o dată.
+Also list projects from	Listați și proiectele din
+Always for this project	Mereu pentru acest proiect
+An Android app	O aplicație Android
+An Android app package: the file you install on a phone.	Un pachet de aplicație Android: fișierul pe care îl instalați pe un telefon.
+An Apple settings file (plist)	Un fișier de setări Apple (plist)
+An app	O aplicație
+An app or a file	O aplicație sau un fișier
+Analyse a JavaScript app	Analizați o aplicație JavaScript
+Analyse a page's JavaScript	Analizați JavaScript-ul unei pagini
+Android app code (DEX)	Cod de aplicație Android (DEX)
+Android app components	Componentele aplicației Android
+Android app package	Pachet de aplicație Android
+Android apps	Aplicații Android
+Android class	Clasă Android
+Android method bytecode	Bytecode-ul metodei Android
+Android resources	Resurse Android
+Annotate function	Adnotați funcția
+Another build is working, so this one waits its turn.	O altă construire este în lucru, așa că aceasta își așteaptă rândul.
+Answer a project's question	Răspundeți la întrebarea unui proiect
+Answer any of them in a message below.	Răspundeți la oricare dintre ele într-un mesaj mai jos.
+Answered by {name}	Răspuns de {name}
+Answers come from {brain}. To build, set up a coding agent in Settings → AI.	Răspunsurile vin de la {brain}. Pentru a construi, configurați un agent de programare în Setări → AI.
+App	Aplicație
+App details on device	Detaliile aplicației pe dispozitiv
+Apple apps	Aplicații Apple
+Apply model options	Aplicați opțiunile modelului
+Approve an agent action	Aprobați o acțiune a agentului
+Apps and games: keep refining until they look this alike to your pictures. Off, the likeness is only reported.	Aplicații și jocuri: continuați rafinarea până arată atât de asemănător cu imaginile dvs. Dezactivat, asemănarea este doar raportată.
+Architectures	Arhitecturi
+Archive	Arhivă
+Archives	Arhive
+Ask a question	Puneți o întrebare
+Ask about a build	Întrebați despre o construire
+Ask about the build	Întrebați despre construire
+Ask about the build, e.g. "where are the latest files?" Nothing changes and no build starts.	Întrebați despre construire, de ex. „unde sunt cele mai noi fișiere?” Nu se schimbă nimic și nu pornește nicio construire.
+Ask about this game	Întrebați despre acest joc
+Ask anything, e.g. "What does this program do?"	Întrebați orice, de ex. „Ce face acest program?”
+Ask before running anything	Întreabă înainte de a rula orice
+Ask each time	Întreabă de fiecare dată
+Ask first	Întreabă mai întâi
+Ask for a change	Cereți o modificare
+Ask for a change, e.g. "bigger buttons" or "add a dark mode"	Cereți o modificare, de ex. „butoane mai mari” sau „adaugă un mod întunecat”
+Ask for a change, e.g. "make it faster" or "add a high-score table"	Cereți o modificare, de ex. „fă-l mai rapid” sau „adaugă un tabel cu scoruri”
+Ask for a change, e.g. "make the header blue" or "add a contact form"	Cereți o modificare, de ex. „fă antetul albastru” sau „adaugă un formular de contact”
+Ask in your own words. Every answer shows how sure we are, and the proof.	Întrebați cu propriile cuvinte. Fiecare răspuns arată cât de siguri suntem și dovada.
+Ask me	Întreabă-mă
+Ask the agent about this	Întrebați agentul despre asta
+Ask the agent about this target. It cites evidence for every claim.	Întrebați agentul despre această țintă. Citează dovezi pentru fiecare afirmație.
+Ask the agent…	Întrebați agentul…
+Ask the person	Întrebați persoana
+Ask: "How does the % key work?"	Întrebați: „Cum funcționează tasta %?”
+Ask: "Is it safe to run?"	Întrebați: „Este sigur de rulat?”
+Ask: "What does it send over the internet?"	Întrebați: „Ce trimite pe internet?”
+Asking for its models…	Se cer modelele…
+Asset catalog	Catalog de resurse
+At most this many rounds of fixes after the first build.	Cel mult atâtea runde de corecturi după prima construire.
+Attach pictures	Atașați imagini
+Attach pictures (or drop or paste them here)	Atașați imagini (sau trageți-le ori lipiți-le aici)
+Auto mode	Mod automat
+Automatic	Automat
+Automatic ({name})	Automat ({name})
+Back	Înapoi
+Best guess	Estimare
+Best guess: a reasonable reading, but not proven.	Estimare: o interpretare rezonabilă, dar nedovedită.
+Binary layout	Structura binarului
+Blocked	Blocat
+Bookmark	Semn de carte
+Budget for a new project	Buget pentru un proiect nou
+Bug report	Raport de eroare
+Build	Construire
+Build a rebuild ledger	Construiți un registru de reconstruire
+Build a stand-in backend	Construiți un backend înlocuitor
+Build with	Construiți cu
+Build with this	Construiți cu acesta
+Build with {name}	Construiți cu {name}
+Build with {name} instead	Construiți cu {name} în schimb
+Build without it	Construiți fără el
+Builder's questions:	Întrebările constructorului:
+Building	Se construiește
+Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window), or an AI with an API key. ADD Craft never sees your account.	Construirea are nevoie de un agent de programare pe acest calculator (Claude Code, Codex sau Gemini CLI: instalați unul și autentificați-vă o dată în fereastra lui) sau de o AI cu cheie API. ADD Craft nu vă vede niciodată contul.
+Building needs a coding agent such as Claude Code, or an AI with an API key.	Construirea are nevoie de un agent de programare precum Claude Code sau de o AI cu cheie API.
+Builds	Construiri
+Builds and answers may use it again.	Construirile și răspunsurile îl pot folosi din nou.
+Builds at once	Construiri simultane
+Builds keep going without stopping to ask you before an action. The builder still never deletes outside its project, changes system settings or publishes anything, and stays within each project's asset budget.	Construirile continuă fără să se oprească să vă întrebe înainte de o acțiune. Constructorul tot nu șterge nimic în afara proiectului, nu schimbă setările sistemului, nu publică nimic și rămâne în bugetul de resurse al fiecărui proiect.
+Builds use this one. Click to choose automatically again.	Construirile îl folosesc pe acesta. Faceți clic pentru a alege din nou automat.
+Built by	Construit de
+Built with	Construit cu
+Built with {stack}, as you asked, so no game engine is needed.	Construit cu {stack}, așa cum ați cerut, deci nu este nevoie de un motor de joc.
+Call graph	Graful apelurilor
+Call path	Calea apelurilor
+Call the build done	Declarați construirea terminată
+Called done. A new message carries on from here.	Declarată terminată. Un mesaj nou continuă de aici.
+Cancel	Anulați
+Cancel: don't use this folder	Anulați: nu folosiți acest dosar
+Capture a website for rebuilding	Capturați un site pentru reconstruire
+Capture inventories	Capturați inventarele
+Capture menus, dialogs and tabs	Capturați meniuri, dialoguri și file
+Change	Schimbați
+Change a setting	Schimbați o setare
+Change an AI's model	Schimbați modelul unei AI
+Change how hard an AI thinks	Schimbați cât de mult gândește o AI
+Change it	Schimbă
+Change…	Schimbați…
+Check	Verificare
+Check .NET native calls	Verificați apelurile native .NET
+Check a rebuild claim	Verificați o afirmație de reconstruire
+Check a scripted web session	Verificați o sesiune web scriptată
+Check an answer	Verificați un răspuns
+Check decompiled C#	Verificați C#-ul decompilat
+Check my build	Verifică construirea mea
+Check the JEB connection	Verificați conexiunea JEB
+Check the asset keys	Verificați cheile de resurse
+Check the setup	Verificați configurarea
+Check {n}	Verificarea {n}
+Check {n}: about {s}% like the original	Verificarea {n}: cam {s}% ca originalul
+Checked against Godot's official checksums before it's used.	Verificat cu sumele de control oficiale Godot înainte de folosire.
+Checking	Se verifică
+Choose a file	Alegeți un fișier
+Choose a folder…	Alegeți un dosar…
+Choose a function, string or section to see it here.	Alegeți o funcție, un text sau o secțiune pentru a le vedea aici.
+Choose an AI's job	Alegeți rolul unei AI
+Choose the folder Ghidra is installed in.	Alegeți dosarul în care este instalat Ghidra.
+Choose what the builder's questions get	Alegeți ce primesc întrebările constructorului
+Choose what to recreate, say what you want, then press Start.	Alegeți ce să recreați, spuneți ce doriți, apoi apăsați Start.
+Choose…	Alegeți…
+Classes	Clase
+Claude Code folder (CLAUDE_CONFIG_DIR)	Dosarul Claude Code (CLAUDE_CONFIG_DIR)
+Clean room	Cameră curată
+Clean room / Deep	Cameră curată / Aprofundat
+Clean room never reads the original's code, files or page source. Deep mode reads them with every tool ADD Craft has.	Camera curată nu citește niciodată codul, fișierele sau sursa paginii originalului. Modul Aprofundat le citește cu toate instrumentele ADD Craft.
+Clean room never reads the original's code, files or page source: it works from what you can see. Deep reads them with every tool, and with Ghidra when it's installed. Every finding records which was used.	Camera curată nu citește niciodată codul, fișierele sau sursa paginii originalului: lucrează cu ce puteți vedea. Modul Aprofundat le citește cu toate instrumentele, iar cu Ghidra când este instalat. Fiecare constatare notează ce mod a fost folosit.
+Clean room on	Cameră curată activă
+Clean room or Deep	Cameră curată sau Aprofundat
+Clean room: nothing inside the original is read. We work from what you can see: pictures, the page as a visitor sees it, and watching it run.	Cameră curată: nu se citește nimic din interiorul originalului. Lucrăm cu ce puteți vedea: imagini, pagina așa cum o vede un vizitator și observarea rulării.
+Clear finished	Ștergeți cele terminate
+Close	Închideți
+Close a Frida session	Închideți o sesiune Frida
+Close a GDB session	Închideți o sesiune GDB
+Close a Rizin debug session	Închideți o sesiune de depanare Rizin
+Close a pinned build	Închideți o construire fixată
+Close it	Închideți-o
+Close it first.	Închideți-o mai întâi.
+Close the website	Închideți site-ul
+Code reconstructed from a program that looks like the C language. Close to what the program does, but not its original source.	Cod reconstruit dintr-un program, asemănător limbajului C. Aproape de ce face programul, dar nu este sursa lui originală.
+Code signature	Semnătura codului
+Coding agent app	Aplicația agentului de programare
+Command palette (Ctrl/⌘ K)	Paleta de comenzi (Ctrl/⌘ K)
+Commands:	Comenzi:
+Compare WebAssembly interfaces	Comparați interfețe WebAssembly
+Compare module exports	Comparați exporturile modulelor
+Compare two .NET builds	Comparați două versiuni .NET
+Compare two app versions	Comparați două versiuni de aplicație
+Compare two artifacts	Comparați două artefacte
+Compare two evidence bundles	Comparați două pachete de dovezi
+Compare two functions	Comparați două funcții
+Compare two page captures	Comparați două capturi de pagină
+Compare two runs	Comparați două rulări
+Compare two screenshots	Comparați două capturi de ecran
+Comparing and rebuilding	Comparare și reconstruire
+Compiled Python file	Fișier Python compilat
+Connect	Conectați
+Connect agent apps	Conectați aplicațiile agenților
+Connect to a browser	Conectați-vă la un browser
+Connect {name}	Conectați {name}
+Connected devices	Dispozitive conectate
+Connected phone	Telefon conectat
+Context window	Fereastra de context
+Continue	Continuați
+Contradicted	Contrazis
+Control-flow graph: a map of every path a function can take, like a flowchart.	Graful fluxului de control: o hartă a tuturor căilor pe care le poate lua o funcție, ca o schemă logică.
+Copies share the files it saves beside itself.	Copiile partajează fișierele pe care le salvează lângă el.
+Copy a file off the phone	Copiați un fișier de pe telefon
+Copy a file to the phone	Copiați un fișier pe telefon
+Copy an app off the phone	Copiați o aplicație de pe telefon
+Copy the command	Copiați comanda
+Copy the evidence id	Copiați id-ul dovezii
+Couldn't add the pictures:	Nu s-au putut adăuga imaginile:
+Couldn't answer:	Nu s-a putut răspunde:
+Couldn't attach the pictures:	Nu s-au putut atașa imaginile:
+Couldn't look through that folder.	Nu s-a putut parcurge acel dosar.
+Couldn't open it.	Nu s-a putut deschide.
+Couldn't open the folder.	Nu s-a putut deschide dosarul.
+Couldn't open {}: {}	Nu s-a putut deschide {}: {}
+Couldn't save your settings.	Nu s-au putut salva setările.
+Couldn't start a worker thread: {e}	Nu s-a putut porni un fir de lucru: {e}
+Couldn't start it.	Nu s-a putut porni.
+Coverage unknown	Acoperire necunoscută
+ADD Craft	ADD Craft
+ADD Craft can't build with {engine}, so Unity is the closest match.	ADD Craft nu poate construi cu {engine}, așa că Unity este cea mai apropiată variantă.
+ADD Craft or the computer closed while it was working. Everything so far is kept; Continue picks up where it stopped.	ADD Craft sau calculatorul s-a închis în timpul lucrului. Tot ce s-a făcut până acum este păstrat; Continuați reia de unde s-a oprit.
+ADD Craft reads its code and files with every tool it has. For your private use.	ADD Craft îi citește codul și fișierele cu toate instrumentele sale. Pentru uz privat.
+ADD Craft reads the original's code, files and page source with every tool it has, and with Ghidra when it's installed.	ADD Craft citește codul, fișierele și sursa paginii originalului cu toate instrumentele sale, iar cu Ghidra când este instalat.
+ADD Craft report.md	ADD Craft report.md
+ADD Craft's records, checks and anything it built in app/ are deleted. Your own files in the folder stay as they are.	Înregistrările, verificările ADD Craft și tot ce a construit în app/ sunt șterse. Fișierele dvs. din dosar rămân neschimbate.
+Crash dump	Imagine de memorie la blocare
+Create the project	Creați proiectul
+Critical	Critic
+Cross-reference: a place in the program that uses or calls the thing you're looking at.	Referință încrucișată: un loc din program care folosește sau apelează lucrul pe care îl priviți.
+Cross-references	Referințe încrucișate
+Cross-references: the places in the program that use or call the thing you're looking at.	Referințe încrucișate: locurile din program care folosesc sau apelează lucrul pe care îl priviți.
+Current document	Documentul curent
+Cursor address	Adresa cursorului
+Cursor function	Funcția de la cursor
+Custom	Personalizat
+Cutter command	Comandă Cutter
+DOS load image	Imagine de încărcare DOS
+Databases	Baze de date
+Decide yourself	Decide singur
+Decode a radio recording	Decodați o înregistrare radio
+Decompile	Decompilați
+Decompile Java with Vineflower	Decompilați Java cu Vineflower
+Decompile many	Decompilați mai multe
+Decompile with JEB	Decompilați cu JEB
+Deep	Aprofundat
+Deep mode now decompiles with Ghidra. The first look at a large program can take several minutes.	Modul Aprofundat decompilează acum cu Ghidra. Prima analiză a unui program mare poate dura câteva minute.
+Deep mode on	Mod Aprofundat activ
+Deep: we read its code, files and page source with every tool we have, and with Ghidra when it's installed. Click to switch.	Aprofundat: îi citim codul, fișierele și sursa paginii cu toate instrumentele, iar cu Ghidra când este instalat. Faceți clic pentru a schimba.
+Default	Implicit
+Delete a project	Ștergeți un proiect
+Delete it	Ștergeți-l
+Delete the project	Ștergeți proiectul
+Delete {name}?	Ștergeți {name}?
+Deleted.	Șters.
+Deleted. Your own files are still in the folder.	Șters. Fișierele dvs. sunt încă în dosar.
+Delete…	Ștergeți…
+Deliberately scrambled to make it hard to read, without changing what it does.	Amestecat intenționat ca să fie greu de citit, fără a schimba ce face.
+Demangle Swift symbols	Decodați simbolurile Swift
+Details	Detalii
+Details about the selected item appear here.	Detaliile elementului selectat apar aici.
+Detect	Detectați
+Device details	Detaliile dispozitivului
+Device features	Funcțiile dispozitivului
+Device folder	Dosarul dispozitivului
+Device log	Jurnalul dispozitivului
+Disassemble sBPF code	Dezasamblați cod sBPF
+Disassembly	Dezasamblare
+Disconnect agent apps	Deconectați aplicațiile agenților
+Dismiss	Închideți
+Dispatch metadata	Metadate de dispecerizare
+Display info	Informații despre afișaj
+Do you have permission?	Aveți permisiunea?
+Does it talk to the internet?	Comunică cu internetul?
+Does it track me?	Mă urmărește?
+Don't allow	Nu permiteți
+Don't ask again (you can change this in Settings)	Nu mai întreba (puteți schimba asta în Setări)
+Done	Gata
+Download	Descărcați
+Download Godot {v}	Descărcați Godot {v}
+Download Unity Hub	Descărcați Unity Hub
+Download and use Ghidra	Descărcați și folosiți Ghidra
+Download it from unity.com and install it.	Descărcați-l de pe unity.com și instalați-l.
+Download it from unrealengine.com and install it.	Descărcați-l de pe unrealengine.com și instalați-l.
+Download the Epic Games Launcher	Descărcați Epic Games Launcher
+Downloads keep going in the background.	Descărcările continuă în fundal.
+Drive an app's screen	Controlați ecranul unei aplicații
+Drop a calculator app (or any small program) on the window.	Trageți pe fereastră o aplicație de calculator (sau orice program mic).
+Drop a file or app anywhere in this window.	Trageți un fișier sau o aplicație oriunde în această fereastră.
+Drop the file on the window. We only read it; nothing runs.	Trageți fișierul pe fereastră. Doar îl citim; nu rulează nimic.
+Drop to attach	Plasați pentru a atașa
+Drop to open it	Plasați pentru a deschide
+Duplicate	Duplicați
+Duplicate a project	Duplicați un proiect
+Duplicate the project	Duplicați proiectul
+Each answer says how sure we are: Seen it, Worked it out or Best guess.	Fiecare răspuns spune cât de siguri suntem: Văzut, Dedus sau Estimare.
+Edit a project file	Editați un fișier de proiect
+Edit them in place	Editați-le pe loc
+Effort:	Efort:
+Electron and JavaScript	Electron și JavaScript
+Electron fuses	Siguranțe Electron
+Engines	Motoare
+Engines and settings	Motoare și setări
+Enter a full web address, like example.com or https://example.com/page.	Introduceți o adresă web completă, ca example.com sau https://example.com/page.
+Enter to send · Shift+Enter for a new line	Enter pentru a trimite · Shift+Enter pentru rând nou
+Epic's own installer. It only opens if Epic's signature checks out.	Programul de instalare propriu Epic. Se deschide doar dacă semnătura Epic este validă.
+Essentials	Esențiale
+Every build of this project.	Fiecare construire a acestui proiect.
+Every finding is saved here with how sure we are.	Fiecare constatare este salvată aici, cu cât de siguri suntem.
+Every tool as well: a workbench with functions, bytes, references and evidence.	Și toate instrumentele: un atelier cu funcții, octeți, referințe și dovezi.
+Everything found so far, as a Markdown file.	Tot ce s-a găsit până acum, ca fișier Markdown.
+Everything so far is kept. Continue picks up where it stopped.	Tot ce s-a făcut până acum este păstrat. Continuați reia de unde s-a oprit.
+Evidence	Dovezi
+Evidence ledger	Registrul dovezilor
+Evidence so far	Dovezi de până acum
+Explain a function	Explicați o funcție
+Explain like I'm new	Explică-mi ca unui începător
+Export a report	Exportați un raport
+Export a report (Markdown)	Exportați un raport (Markdown)
+Export captured scripts	Exportați scripturile capturate
+Export evidence	Exportați dovezile
+Export report	Exportați raportul
+Extended	Extins
+Extract an archive	Extrageți o arhivă
+Extract firmware	Extrageți firmware-ul
+Extract with this	Extrageți cu acesta
+Extracts	Extrageri
+File formats	Formate de fișier
+Files packed inside a file	Fișiere împachetate într-un fișier
+Filter	Filtru
+Filter by name	Filtrați după nume
+Filter the files	Filtrați fișierele
+Filter…	Filtrați…
+Find Android classes	Găsiți clase Android
+Find Java classes	Găsiți clase Java
+Find a call path	Găsiți o cale de apel
+Find a game's files	Găsiți fișierele unui joc
+Find an app	Găsiți o aplicație
+Find in-page MCP tools	Găsiți instrumente MCP în pagină
+Find it automatically	Găsiți-l automat
+Find out how any software works, then craft your own.	Aflați cum funcționează orice software, apoi creați-vă propriul.
+Find the original source line	Găsiți linia sursă originală
+Firmware regions	Regiuni de firmware
+Fold the sidebar	Restrângeți bara laterală
+Folders of projects, and projects started in a folder you picked. Removing one only takes it off the list.	Dosare de proiecte și proiecte pornite într-un dosar ales de dvs. Eliminarea unuia doar îl scoate din listă.
+Follow the installer that opened. Come back here when it's done.	Urmați programul de instalare care s-a deschis. Reveniți aici când s-a terminat.
+Follow the steps on rustup.rs, then come back here.	Urmați pașii de pe rustup.rs, apoi reveniți aici.
+For everything you make, like the switch in the title bar.	Pentru tot ce creați, ca butonul din bara de titlu.
+For example: a website for my bakery	De exemplu: un site pentru brutăria mea
+For example: recreate this website	De exemplu: recreați acest site
+For example: the same app, but simpler	De exemplu: aceeași aplicație, dar mai simplă
+For example: the same game, with a high-score table	De exemplu: același joc, cu un tabel de scoruri
+Force-stop an app	Opriți forțat o aplicație
+Forget the key	Uitați cheia
+Found on this computer	Găsit pe acest calculator
+Found {} AI option(s) on this computer	S-au găsit {} opțiuni AI pe acest calculator
+Frida devices	Dispozitive Frida
+Frida instrumentation	Instrumentare Frida
+Frida processes	Procese Frida
+Frida session status	Starea sesiunii Frida
+From	De la
+Frozen copy	Copie înghețată
+Function address	Adresa funcției
+Function assembly	Asamblarea funcției
+Function dossier	Dosarul funcției
+Function info	Informații despre funcție
+Function instructions	Instrucțiunile funcției
+Function references	Referințele funcției
+Functions	Funcții
+GDB command	Comandă GDB
+GDB session status	Starea sesiunii GDB
+Game assets	Resursele jocului
+Game engines	Motoare de joc
+Game files	Fișierele jocului
+General	General
+Generate a 3D model	Generați un model 3D
+Generate a picture	Generați o imagine
+Generate custom pictures and models	Generați imagini și modele personalizate
+Generated art (games)	Grafică generată (jocuri)
+Generated assets	Resurse generate
+Generated pictures and 3D models are made with fal.ai.	Imaginile și modelele 3D generate sunt create cu fal.ai.
+Get Ghidra	Obțineți Ghidra
+Get Ghidra for Deep mode	Obțineți Ghidra pentru modul Aprofundat
+Get Unity Hub	Obțineți Unity Hub
+Get a key at {name}	Obțineți o cheie la {name}
+Get the Epic Games Launcher	Obțineți Epic Games Launcher
+Get {name}	Obțineți {name}
+Getting Ghidra	Se obține Ghidra
+Getting Godot	Se obține Godot
+Getting Unity Hub	Se obține Unity Hub
+Getting the Epic Games Launcher	Se obține Epic Games Launcher
+Ghidra	Ghidra
+Ghidra folder	Dosarul Ghidra
+Ghidra is ready	Ghidra este gata
+Ghidra is ready. Deep mode uses it from now on.	Ghidra este gata. Modul Aprofundat îl folosește de acum.
+Ghidra isn't installed, so the built-in decompiler stands in. Get it in Settings → Engines.	Ghidra nu este instalat, așa că îl înlocuiește decompilatorul încorporat. Îl puteți obține din Setări → Motoare.
+Ghidra isn't on this computer yet, so the built-in decompiler stands in.	Ghidra nu este încă pe acest calculator, așa că îl înlocuiește decompilatorul încorporat.
+Ghidra will use half of this computer's memory (up to {gb} GB).	Ghidra va folosi jumătate din memoria acestui calculator (până la {gb} GB).
+Ghidra will use up to {gb} GB of memory.	Ghidra va folosi până la {gb} GB de memorie.
+Ghidra, a free reverse-engineering tool from the NSA, gives Deep mode richer decompiled code and types.	Ghidra, un instrument gratuit de inginerie inversă de la NSA, oferă modului Aprofundat cod decompilat și tipuri mai bogate.
+Go home	Acasă
+Go program details	Detaliile programului Go
+Go to address	Mergeți la adresă
+Go to offset (0x…)	Mergeți la poziția (0x…)
+Go to the project	Mergeți la proiect
+Good enough	Destul de bine
+Got it	Am înțeles
+Graph	Graf
+Half of this computer's memory, up to {gb} GB.	Jumătate din memoria acestui calculator, până la {gb} GB.
+Here's a first look:	Iată o primă privire:
+Here's what I found on that page:	Iată ce am găsit pe acea pagină:
+Hex	Hex
+Hide pinned builds	Ascundeți construirile fixate
+Hide the answer	Ascundeți răspunsul
+Hide the console	Ascundeți consola
+High	Ridicat
+Home	Acasă
+How alike a rebuild must look to the original before refining stops.	Cât de asemănătoare trebuie să arate o reconstruire față de original înainte să se oprească rafinarea.
+How closely may ADD Craft look at it?	Cât de atent are voie ADD Craft să se uite la el?
+How complete is the rebuild	Cât de completă este reconstruirea
+How do I open an app?	Cum deschid o aplicație?
+How do the window and the page talk to each other?	Cum comunică fereastra și pagina între ele?
+How does the % key work?	Cum funcționează tasta %?
+How is this app built?	Cum este construită această aplicație?
+How is this app put together?	Cum este alcătuită această aplicație?
+How many projects may build at the same time. More wait their turn.	Câte proiecte pot construi în același timp. Celelalte își așteaptă rândul.
+How should the builder use them?	Cum să le folosească constructorul?
+I have Ghidra	Am Ghidra
+I have permission	Am permisiunea
+I want to make things work together	Vreau să fac lucrurile să funcționeze împreună
+I'm checking whether it's safe	Verific dacă este sigur
+I'm keeping old software alive	Țin în viață software vechi
+I'm learning how things work	Învăț cum funcționează lucrurile
+I'm new to this	Sunt nou în asta
+ILSpy decompile	Decompilare ILSpy
+Ideas:	Idei:
+Identify a Flutter build	Identificați o versiune Flutter
+Import a source folder	Importați un dosar sursă
+Import evidence	Importați dovezi
+Imports / Exports	Importuri / Exporturi
+In Deep mode this one takes a game's own files out after the study. Click to stop.	În modul Aprofundat, acesta extrage fișierele proprii ale unui joc după studiu. Faceți clic pentru a opri.
+In Unity Hub: sign in (or make a free account) and accept the free Personal licence. Then open Installs, press Install Editor and choose the recommended version. About 10 GB.	În Unity Hub: autentificați-vă (sau creați un cont gratuit) și acceptați licența gratuită Personal. Apoi deschideți Installs, apăsați Install Editor și alegeți versiunea recomandată. Aproximativ 10 GB.
+In the launcher: sign in, open Unreal Engine, then Library, and press + next to Engine Versions to install one. About 60 GB.	În launcher: autentificați-vă, deschideți Unreal Engine, apoi Library și apăsați + lângă Engine Versions pentru a instala una. Aproximativ 60 GB.
+In use	În uz
+Inside	În interior
+Inspect a Dart AOT snapshot	Inspectați un snapshot Dart AOT
+Inspect a network recording	Inspectați o înregistrare de rețea
+Inspect a web page	Inspectați o pagină web
+Inspect an Electron page	Inspectați o pagină Electron
+Inspect data	Inspectați datele
+Inspect instruction	Inspectați instrucțiunea
+Inspector	Inspector
+Install Rust	Instalați Rust
+Install Unity Hub	Instalați Unity Hub
+Install Visual Studio Community (free) and tick "Game development with C++".	Instalați Visual Studio Community (gratuit) și bifați „Game development with C++”.
+Install Xcode	Instalați Xcode
+Install an app	Instalați o aplicație
+Install an engine	Instalați un motor
+Install the launcher	Instalați launcher-ul
+Installed	Instalat
+Installed apps	Aplicații instalate
+Inter-process communication: how two parts of an app (or two apps) send messages to each other.	Comunicare între procese: cum își trimit mesaje două părți ale unei aplicații (sau două aplicații).
+Interface Builder documents	Documente Interface Builder
+Interrupted	Întrerupt
+Inventory an archive or app bundle	Inventariați o arhivă sau un pachet de aplicație
+Investigating	Se investighează
+Investigation so far	Investigația de până acum
+Is Apktool available?	Este disponibil Apktool?
+Is adb available?	Este disponibil adb?
+Is an asset key set up?	Este configurată o cheie pentru resurse?
+Is anything in here a program?	Este ceva de aici un program?
+Is anything sensitive saved in plain text?	Este salvat ceva sensibil ca text simplu?
+Is it safe to look inside programs?	Este sigur să mă uit în interiorul programelor?
+Is it safe to run?	Este sigur de rulat?
+Is there any readable text inside?	Există text lizibil în interior?
+Is this file safe to open?	Este sigur să deschid acest fișier?
+It closed straight away.	S-a închis imediat.
+It closed straight away. It said:	S-a închis imediat. A spus:
+It isn't on this computer yet. ADD Craft can download Ghidra {version} and the Java runtime it needs (about {mb} MB), check both against their publishers' checksums, and set them up in its own folder. Nothing else on your computer changes.	Nu este încă pe acest calculator. ADD Craft poate descărca Ghidra {version} și mediul Java de care are nevoie (aproximativ {mb} MB), le poate verifica pe amândouă cu sumele de control ale editorilor și le poate configura în propriul dosar. Nimic altceva nu se schimbă pe calculator.
+It isn't on this computer yet. Install Ghidra {version} from its release page, then choose its folder.	Nu este încă pe acest calculator. Instalați Ghidra {version} de pe pagina sa de lansări, apoi alegeți-i dosarul.
+It's already open.	Este deja deschis.
+It's already open. Right-click it to open another copy.	Este deja deschis. Faceți clic dreapta pentru a deschide altă copie.
+It's done	S-a terminat
+It's mine, or I'm allowed to look	Este al meu sau am voie să mă uit
+Its copy is deleted, with anything it saved there. The project itself stays as it is.	Copia sa este ștearsă, cu tot ce a salvat acolo. Proiectul în sine rămâne neschimbat.
+Its folder is deleted with everything in it: what was built, the checks and the conversation.	Dosarul său este șters cu tot conținutul: ce s-a construit, verificările și conversația.
+Its own code	Propriul cod
+Its own sign-in, settings and conversations: another folder is another account. Empty: its usual folder.	Autentificare, setări și conversații proprii: alt dosar înseamnă alt cont. Gol: dosarul său obișnuit.
+Java archive overview	Prezentarea arhivei Java
+Java class	Clasă Java
+Java method bytecode and pseudo-Java	Bytecode-ul metodei Java și pseudo-Java
+Java program code (one class)	Cod de program Java (o clasă)
+Java programs	Programe Java
+Java runtime	Mediu Java
+Jobs	Sarcini
+Jobs ({n_jobs})	Sarcini ({n_jobs})
+Jobs ({n})	Sarcini ({n})
+Just a question: nothing was changed. Answered by	Doar o întrebare: nu s-a schimbat nimic. Răspuns de
+Just ask	Doar întreabă
+Just look inside	Doar privește în interior
+Work on my project	Lucrează la proiectul meu
+Work on a project you already have	Lucrați la un proiect pe care îl aveți deja
+Pick its folder, say what you want, then press Start.	Alegeți-i dosarul, spuneți ce doriți, apoi apăsați Start.
+Where is your project?	Unde este proiectul dvs.?
+Choose your project's folder…	Alegeți dosarul proiectului…
+For example: add a dark mode	De exemplu: adaugă un mod întunecat
+Pick your project's folder first.	Alegeți mai întâi dosarul proiectului.
+Pick your project's folder	Alegeți dosarul proiectului
+That folder is empty. Pick the folder your project's files are in.	Acel dosar este gol. Alegeți dosarul în care se află fișierele proiectului.
+Keep going without asking	Continuă fără să întrebe
+Keep it	Păstrați-o
+Keep it in the sidebar to open any time, whatever later builds change.	Păstrați-o în bara laterală pentru a o deschide oricând, orice ar schimba construirile ulterioare.
+Keep the build as it is and stop offering to carry on.	Păstrați construirea așa cum este și nu mai oferiți continuarea.
+Keep this version in the sidebar to open any time.	Păstrați această versiune în bara laterală pentru a o deschide oricând.
+Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.	Păstrează această versiune exact cum este acum. Construirile ulterioare nu o pot schimba sau strica, iar tot ce salvează rămâne cu copia.
+Key saved	Cheie salvată
+Keyed archive	Arhivă cu cheie
+Kind	Tip
+Language	Limbă
+Last: {what}	Ultima: {what}
+Launch an app	Lansați o aplicație
+Leave a few GB for the rest of your computer.	Lăsați câțiva GB pentru restul calculatorului.
+Leave a path empty to use the managed install. We never need environment variables.	Lăsați o cale goală pentru a folosi instalarea gestionată. Nu avem nevoie niciodată de variabile de mediu.
+Leave empty to use the one ADD Craft sets up.	Lăsați gol pentru a folosi varianta configurată de ADD Craft.
+Let a project generate assets	Permiteți unui proiect să genereze resurse
+Let's go	Să începem
+Lets the builder make realistic 3D models and textures for games, {model} a model, with a {budget} budget per project.	Permite constructorului să creeze modele 3D și texturi realiste pentru jocuri, {model} un model, cu un buget de {budget} pe proiect.
+Library resolution	Rezolvarea bibliotecilor
+Light copy: shares big files with the project	Copie ușoară: partajează fișierele mari cu proiectul
+Likeness	Asemănare
+Line up code and behaviour	Aliniați codul cu comportamentul
+Line up source with the bundle	Aliniați sursa cu pachetul
+List Electron pages	Listați paginile Electron
+List JEB units	Listați unitățile JEB
+List JS runtime targets	Listați țintele runtime JS
+List a Unity assets file	Listați un fișier de resurse Unity
+List a Unity bundle	Listați un pachet Unity
+List a game's archives	Listați arhivele unui joc
+List a node's event listeners	Listați ascultătorii de evenimente ai unui nod
+List an AI's models	Listați modelele unei AI
+List an Unreal IoStore container	Listați un container Unreal IoStore
+List an Unreal pak	Listați un pak Unreal
+List bookmarks	Listați semnele de carte
+List browser pages	Listați paginile browserului
+List documents	Listați documentele
+List engines	Listați motoarele
+List functions	Listați funcțiile
+List names	Listați numele
+List open targets	Listați țintele deschise
+List pinned builds	Listați construirile fixate
+List plugins	Listați pluginurile
+List project files	Listați fișierele proiectului
+List projects	Listați proiectele
+List questions about a build	Listați întrebările despre o construire
+List radio decoders	Listați decodoarele radio
+List segments	Listați segmentele
+List shared Cutter sessions	Listați sesiunile Cutter partajate
+List strings	Listați textele
+Live: the project's latest build	În direct: cea mai nouă construire a proiectului
+Load a picture	Încărcați o imagine
+Load a screenshot	Încărcați o captură de ecran
+Load model options	Încărcați opțiunile modelului
+Loading…	Se încarcă…
+Log	Jurnal
+Look again	Căutați din nou
+Look at a game	Priviți un joc
+Look at a website	Priviți un site
+Look at the game	Priviți jocul
+Look for AI on this computer	Căutați AI pe acest calculator
+Look for game engines	Căutați motoare de joc
+Look for projects again	Căutați din nou proiecte
+Looked at everything	S-a analizat tot
+Looked at part of it	S-a analizat o parte
+Looked at {a} of {b}	S-au analizat {a} din {b}
+Looking for AI on this computer…	Se caută AI pe acest calculator…
+Looking for game engines on this computer…	Se caută motoare de joc pe acest calculator…
+Looking for the game's files…	Se caută fișierele jocului…
+Looking inside needs Deep mode	Privirea în interior necesită modul Aprofundat
+Looking inside software you own or are allowed to examine is normal and often protected (learning, compatibility, security). Saying why helps you keep to it; it stays on this computer.	Să priviți în interiorul unui software pe care îl dețineți sau aveți voie să îl examinați este normal și adesea protejat (învățare, compatibilitate, securitate). Precizarea motivului vă ajută să rămâneți în limite; rămâne pe acest calculator.
+Looking on this computer…	Se caută pe acest calculator…
+Low	Scăzut
+Mach-O structure	Structura Mach-O
+Made a copy: {name}	S-a făcut o copie: {name}
+Made with fal.ai and paid from your account: {model} a 3D model, {picture} a picture. Off, the game is built without them.	Create cu fal.ai și plătite din contul dvs.: {model} un model 3D, {picture} o imagine. Dezactivat, jocul este construit fără ele.
+Made with {engine}	Creat cu {engine}
+Made without looking inside the original.	Creat fără a privi în interiorul originalului.
+Make a game that plays like this	Faceți un joc care se joacă așa
+Make a simpler version of this game	Faceți o versiune mai simplă a acestui joc
+Make my own version	Fă-mi propria versiune
+Make my own version of this app	Fă-mi propria versiune a acestei aplicații
+Making my own thing talk to something else.	Fac ca lucrul meu să comunice cu altceva.
+Many source files packed into one big file so an app or web page loads faster.	Multe fișiere sursă împachetate într-un singur fișier mare, ca o aplicație sau o pagină web să se încarce mai repede.
+Map a HarmonyOS app	Cartografiați o aplicație HarmonyOS
+Map a page's module graph	Cartografiați graful de module al unei pagini
+Map an Android app	Cartografiați o aplicație Android
+Map an Apple app	Cartografiați o aplicație Apple
+Markdown	Markdown
+Match functions between two builds	Potriviți funcțiile între două versiuni
+Match my pictures	Potrivește-te cu imaginile mele
+Match static code to what ran	Potriviți codul static cu ce a rulat
+Maximise	Maximizați
+May I run "{title}"?	Pot rula „{title}”?
+May I {action}?	Pot să {action}?
+Measure which code ran	Măsurați ce cod a rulat
+Medium	Mediu
+Memory for Ghidra	Memorie pentru Ghidra
+Minimise	Minimizați
+Mode	Mod
+Text bigger or smaller: Ctrl/⌘ + and Ctrl/⌘ −. Ctrl/⌘ 0 resets it.	Text mai mare sau mai mic: Ctrl/⌘ + și Ctrl/⌘ −. Ctrl/⌘ 0 îl resetează.
+Model	Model
+Model options	Opțiunile modelului
+Model: {model}	Model: {model}
+Modules	Module
+More detail	Mai multe detalii
+More makes a big program's first look faster.	Mai mult face mai rapidă prima analiză a unui program mare.
+More memory makes Ghidra's first look at a big program faster; leave some for the rest of the computer. Used from the next time Ghidra starts.	Mai multă memorie face mai rapidă prima analiză Ghidra a unui program mare; lăsați ceva și pentru restul calculatorului. Se aplică de la următoarea pornire a Ghidra.
+Name (optional)	Nume (opțional)
+Name an address	Denumiți o adresă
+Name at address	Numele de la adresă
+Name many addresses	Denumiți mai multe adrese
+Names the program's author gave to functions or variables that survived in the file.	Nume date de autorul programului unor funcții sau variabile, care au rămas în fișier.
+Needs a fal.ai key. Until then the game is built without them.	Necesită o cheie fal.ai. Până atunci, jocul este construit fără ele.
+Needs you	Are nevoie de dvs.
+Network	Rețea
+New	Nou
+New project	Proiect nou
+New projects go in	Proiectele noi merg în
+Next address	Adresa următoare
+No AI (built-in engines only)	Fără AI (doar motoarele încorporate)
+No AI brain is set up, so answers come straight from the built-in engines. Add one any time for plain-words explanations.	Nu este configurat niciun creier AI, așa că răspunsurile vin direct de la motoarele încorporate. Adăugați unul oricând pentru explicații în cuvinte simple.
+No AI for now	Fără AI deocamdată
+No AI is set up yet. The built-in engines still work; an AI adds plain-words answers.	Încă nu este configurată nicio AI. Motoarele încorporate funcționează în continuare; o AI adaugă răspunsuri în cuvinte simple.
+No Unreal or Unity archives were found. Pick the folder the game is installed in.	Nu s-au găsit arhive Unreal sau Unity. Alegeți dosarul în care este instalat jocul.
+No coding agent was found on this computer yet.	Încă nu s-a găsit niciun agent de programare pe acest calculator.
+No evidence yet	Încă nu există dovezi
+No game files here	Nu există fișiere de joc aici
+No jobs yet. Long tasks show their progress here, and you can cancel them.	Încă nu există sarcini. Sarcinile lungi își arată progresul aici și le puteți anula.
+No matches	Nicio potrivire
+No open questions	Nicio întrebare deschisă
+No plugins yet.	Încă nu există pluginuri.
+No result yet	Încă niciun rezultat
+No targets	Nicio țintă
+No tool named {tool}	Niciun instrument numit {tool}
+None	Niciunul
+None yet. Screenshots help it look right.	Încă niciuna. Capturile de ecran îl ajută să arate corect.
+Not allowed	Nepermis
+Not allowed.	Nepermis.
+Not available yet	Încă indisponibil
+Not compared yet: {what}	Încă necomparat: {what}
+Not installed	Neinstalat
+Not now	Nu acum
+Nothing allowed yet.	Încă nu este permis nimic.
+Nothing can build yet: install Claude Code (and sign in to it once), or add an AI with an API key below.	Încă nu se poate construi nimic: instalați Claude Code (și autentificați-vă o dată) sau adăugați mai jos o AI cu cheie API.
+Nothing found	Nu s-a găsit nimic
+Nothing found yet. We look for API keys, local model servers (Ollama, LM Studio) and agent apps you already have. One on another port or computer can be added by its address below.	Încă nu s-a găsit nimic. Căutăm chei API, servere de modele locale (Ollama, LM Studio) și aplicații de agenți pe care le aveți deja. Unul aflat pe alt port sau alt calculator poate fi adăugat mai jos după adresă.
+Nothing inside it is read.	Nu se citește nimic din interiorul lui.
+Nothing inside it is read; ADD Craft works from what you can see. Your version gets its own art.	Nu se citește nimic din interiorul lui; ADD Craft lucrează cu ce puteți vedea. Versiunea dvs. primește propria grafică.
+Nothing inside the original is read: not its code, files or page source. ADD Craft works from what you can see: pictures, the page as a visitor sees it, and watching it run.	Nu se citește nimic din interiorul originalului: nici codul, nici fișierele, nici sursa paginii. ADD Craft lucrează cu ce puteți vedea: imagini, pagina așa cum o vede un vizitator și observarea rulării.
+Nothing made yet. What you make shows up here.	Încă nu ați creat nimic. Ce creați apare aici.
+Nothing matches the filter.	Nimic nu corespunde filtrului.
+Nothing matches.	Nimic nu corespunde.
+Nothing new for {time}. Long steps can be quiet; if it stays like this, press Pause.	Nimic nou de {time}. Pașii lungi pot fi tăcuți; dacă rămâne așa, apăsați Pauză.
+Nothing open	Nimic deschis
+Nothing open yet	Încă nimic deschis
+Nothing selected	Nimic selectat
+Nothing to show	Nimic de afișat
+Nothing uses it until it's on again; it keeps its key.	Nimic nu îl folosește până nu este activat din nou; își păstrează cheia.
+Nothing — start fresh	Nimic — începeți de la zero
+Now	Acum
+Now: {what} ({time})	Acum: {what} ({time})
+Objective-C classes	Clase Objective-C
+Objective-C protocols	Protocoale Objective-C
+Observe a JS runtime	Observați un runtime JS
+Of this, {cost} was charged to an API key.	Din acestea, {cost} a fost taxat pe o cheie API.
+Off	Dezactivat
+Ollama or LM Studio on another computer, or any service that speaks the OpenAI API.	Ollama sau LM Studio pe alt calculator, sau orice serviciu care folosește API-ul OpenAI.
+On	Activat
+One line, in plain words. It stays on this computer and is never sent anywhere.	Un rând, în cuvinte simple. Rămâne pe acest calculator și nu este trimis nicăieri.
+One-shot instrumentation	Instrumentare dintr-o singură rulare
+Only for Ghidra. Empty = managed.	Doar pentru Ghidra. Gol = gestionat.
+Only its name changes; its folder stays where it is.	Se schimbă doar numele; dosarul rămâne unde este.
+Only take pictures out of games you made, or whose owner allows it. A game's art is usually protected by copyright and by the game's licence.	Extrageți imagini doar din jocuri create de dvs. sau ai căror proprietari permit asta. Grafica unui joc este de obicei protejată prin drepturi de autor și prin licența jocului.
+Only the pin goes; the project and its app stay as they are.	Se elimină doar fixarea; proiectul și aplicația lui rămân neschimbate.
+Open	Deschideți
+Open "Show me the proof" to see the exact code we found, and how sure we are.	Deschideți „Arată-mi dovada” pentru a vedea codul exact pe care l-am găsit și cât de siguri suntem.
+Open Ghidra's release page	Deschideți pagina de lansări Ghidra
+Open Unity Hub	Deschideți Unity Hub
+Open a calculator app and find the code behind one button.	Deschideți o aplicație de calculator și găsiți codul din spatele unui buton.
+Open a file in JEB	Deschideți un fișier în JEB
+Open a file or drop one here.	Deschideți un fișier sau trageți-l aici.
+Open a file…	Deschideți un fișier…
+Open a folder or app bundle	Deschideți un dosar sau un pachet de aplicație
+Open a folder or app bundle…	Deschideți un dosar sau un pachet de aplicație…
+Open a folder…	Deschideți un dosar…
+Open a pinned build	Deschideți o construire fixată
+Open a project's folder	Deschideți dosarul unui proiect
+Open a website	Deschideți un site
+Open an app or file	Deschideți o aplicație sau un fișier
+Open an engine's app	Deschideți aplicația unui motor
+Open another copy	Deschideți altă copie
+Open another target	Deschideți altă țintă
+Open files, folders or apps; you can have several open at once.	Deschideți fișiere, dosare sau aplicații; puteți avea mai multe deschise simultan.
+Open folder	Deschideți dosarul
+Open in the workbench	Deschideți în atelier
+Open it	Deschideți-l
+Open log	Deschideți jurnalul
+Open one of the files inside it to see its bytes.	Deschideți unul dintre fișierele din interior pentru a-i vedea octeții.
+Open questions	Întrebări deschise
+Open something	Deschideți ceva
+Open something first: drop a file or app here, or choose "Just look inside" on New project. Then I can look inside it.	Deschideți mai întâi ceva: trageți aici un fișier sau o aplicație ori alegeți „Doar privește în interior” la Proiect nou. Apoi pot să mă uit în interior.
+Open something to start	Deschideți ceva pentru a începe
+Open the Epic Games Launcher	Deschideți Epic Games Launcher
+Open the app	Deschideți aplicația
+Open the app you're curious about.	Deschideți aplicația care vă interesează.
+Open the download page	Deschideți pagina de descărcare
+Open the folder	Deschideți dosarul
+Open the installer app	Deschideți programul de instalare
+Open the website	Deschideți site-ul
+Open {name}	Deschideți {name}
+Opened {name}	S-a deschis {name}
+Opened {name}. Taking a first look…	S-a deschis {name}. Se face o primă analiză…
+Opened {}	S-a deschis {}
+Opening {name}…	Se deschide {name}…
+Open…	Deschideți…
+Or type your answer…	Sau scrieți răspunsul…
+Original	Original
+Other pages of a website studied and compared besides the one you gave.	Alte pagini ale unui site, studiate și comparate pe lângă cea pe care ați dat-o.
+Overview	Prezentare generală
+Packet capture overview	Prezentarea capturii de pachete
+Packet fields	Câmpurile pachetelor
+Page through evidence	Răsfoiți dovezile
+Part of the app got stuck, so it was stopped and the rest carried on. Your work is kept.	O parte din aplicație s-a blocat, așa că a fost oprită, iar restul a continuat. Munca dvs. este păstrată.
+Part of the app is stuck. Restarting clears it, and your work is kept.	O parte din aplicație este blocată. Repornirea o deblochează, iar munca dvs. este păstrată.
+Part of this screen hit a bug and was skipped. Your work is safe.	O parte a acestui ecran a întâlnit o eroare și a fost sărită. Munca dvs. este în siguranță.
+Paste pictures	Lipiți imagini
+Paste your API key (kept in your system keychain)	Lipiți cheia API (păstrată în portchei-ul sistemului)
+Paste your {name} key	Lipiți cheia {name}
+Path	Cale
+Pause	Pauză
+Pausing…	Se pune pe pauză…
+Pause the build first, then delete the project.	Puneți mai întâi construirea pe pauză, apoi ștergeți proiectul.
+Pause the build first.	Puneți mai întâi construirea pe pauză.
+Paused	Pe pauză
+Paused.	Pe pauză.
+Pick a folder with projects in it	Alegeți un dosar care conține proiecte
+Pick a game's folder	Alegeți dosarul unui joc
+Pick another folder…	Alegeți alt dosar…
+Pick another game	Alegeți alt joc
+Pick something on the left	Alegeți ceva din stânga
+Pick the app or game folder	Alegeți dosarul aplicației sau jocului
+Pick the app, game or file to rebuild	Alegeți aplicația, jocul sau fișierul de reconstruit
+Pick the folder for this project	Alegeți dosarul pentru acest proiect
+Pick the game's folder	Alegeți dosarul jocului
+Picture a program's window	Imaginea ferestrei unui program
+Picture model	Model de imagine
+Pictures	Imagini
+Pictures can't be saved from IoStore containers yet; you can see what's inside.	Imaginile nu pot fi salvate încă din containere IoStore; puteți vedea ce conțin.
+Pictures of the original	Imagini ale originalului
+Pieces of text stored inside a program, like messages, web addresses or file names.	Texte stocate într-un program, ca mesaje, adrese web sau nume de fișiere.
+Pin a build	Fixați o construire
+Pin a project's build	Fixați construirea unui proiect
+Pin it	Fixați-o
+Pin name	Numele fixării
+Pin removed.	Fixare eliminată.
+Pin this build	Fixați această construire
+Pinned	Fixat
+Pinned builds	Construiri fixate
+Pinned: {name}. Open it from the sidebar any time.	Fixat: {name}. Îl puteți deschide oricând din bara laterală.
+Plain words, big buttons, and I'll explain everything.	Cuvinte simple, butoane mari și vă explic totul.
+Plain words, short sentences, and every technical word explained.	Cuvinte simple, propoziții scurte și fiecare termen tehnic explicat.
+Plan	Plan
+Plan connecting agent apps	Planificați conectarea aplicațiilor agenților
+Play a project's result	Rulați rezultatul unui proiect
+Play the game	Jucați jocul
+Plugin added. Read its tools to start using them.	Plugin adăugat. Citiți-i instrumentele pentru a începe să le folosiți.
+Plugin arguments	Argumentele pluginului
+Plugin command or address	Comanda sau adresa pluginului
+Plugin id	Id-ul pluginului
+Plugin removed.	Plugin eliminat.
+Plugins	Pluginuri
+Plugins add tools ADD Craft offers as its own: MCP servers (a command or an address; read their tools after adding) or WebAssembly components (a .wasm file, which can't touch your files or the network).	Pluginurile adaugă instrumente pe care ADD Craft le oferă ca proprii: servere MCP (o comandă sau o adresă; citiți-le instrumentele după adăugare) sau componente WebAssembly (un fișier .wasm, care nu poate atinge fișierele dvs. sau rețeaua).
+Plugins added here always ask before each call.	Pluginurile adăugate aici întreabă mereu înainte de fiecare apel.
+Plugins read. Their new tools are offered from the next start.	Pluginuri citite. Noile lor instrumente sunt oferite de la următoarea pornire.
+Preserving software that's no longer supported.	Păstrarea software-ului care nu mai este întreținut.
+Preview a project's website	Previzualizați site-ul unui proiect
+Preview the website	Previzualizați site-ul
+Previous address	Adresa anterioară
+Program: found automatically	Program: găsit automat
+Program: {path}	Program: {path}
+Programs (native code)	Programe (cod nativ)
+Progress	Progres
+Project details	Detaliile proiectului
+Project name	Numele proiectului
+Projects	Proiecte
+Projects and builds	Proiecte și construiri
+Property list	Listă de proprietăți
+Pseudo-C	Pseudo-C
+Purpose	Scop
+Raise the asset budget	Măriți bugetul de resurse
+Raise the budget by {amount}	Măriți bugetul cu {amount}
+Raw machine code	Cod mașină brut
+Read AI settings	Citiți setările AI
+Read a Unity game's IL2CPP metadata	Citiți metadatele IL2CPP ale unui joc Unity
+Read a game's files	Citiți fișierele unui joc
+Read a project file	Citiți un fișier de proiect
+Read a setting	Citiți o setare
+Read a text file	Citiți un fișier text
+Read an app's screen	Citiți ecranul unei aplicații
+Read bytes	Citiți octeți
+Read comment	Citiți comentariul
+Read inline comment	Citiți comentariul din linie
+Read its tools	Citiți-i instrumentele
+Read pinned builds	Citiți construirile fixate
+Read projects	Citiți proiectele
+Read the journal	Citiți jurnalul
+Read the plugin's tools	Citiți instrumentele pluginului
+Read the project	Citiți proiectul
+Reading what's inside…	Se citește conținutul…
+Ready	Gata
+Ready: {what} is on this computer.	Gata: {what} este pe acest calculator.
+Reasoning	Raționament
+Rebuild status	Starea reconstruirii
+Record a finding	Înregistrați o constatare
+Record a hypothesis	Înregistrați o ipoteză
+Record an open question	Înregistrați o întrebare deschisă
+Recover readable sources	Recuperați surse lizibile
+Recreate it with darker colours	Recreați-l cu culori mai închise
+Recreate just its main feature	Recreați doar funcția sa principală
+Recreate this website	Recreați acest site
+Recreated games are built with the original's own engine when it's here (Unity, Unreal or Godot), else Unity, and Rust as the last resort.	Jocurile recreate sunt construite cu motorul originalului când este aici (Unity, Unreal sau Godot), altfel cu Unity, iar Rust este ultima variantă.
+References to a name	Referințe la un nume
+Refining rounds	Runde de rafinare
+Refresh plugins	Reîmprospătați pluginurile
+Regions of a program file, each with one purpose: code, text, pictures, settings.	Zone ale unui fișier de program, fiecare cu un singur rol: cod, text, imagini, setări.
+Reload	Reîncărcați
+Remember permission	Rețineți permisiunea
+Remove	Eliminați
+Remove a pin	Eliminați o fixare
+Remove a pinned build	Eliminați o construire fixată
+Remove a plugin	Eliminați un plugin
+Remove an AI	Eliminați o AI
+Remove an app	Eliminați o aplicație
+Remove an asset key	Eliminați o cheie de resurse
+Remove bookmark	Eliminați semnul de carte
+Remove it	Eliminați-l
+Remove it and its key	Eliminați-l împreună cu cheia
+Remove {name}	Eliminați {name}
+Remove {name}?	Eliminați {name}?
+Remove…	Eliminați…
+Rename	Redenumiți
+Rename a pinned build	Redenumiți o construire fixată
+Rename a project	Redenumiți un proiect
+Rename the pin	Redenumiți fixarea
+Rename the project	Redenumiți proiectul
+Rename…	Redenumiți…
+Reset	Resetați
+Resolve a call	Rezolvați un apel
+Resolved	Rezolvat
+Resources	Resurse
+Restart	Reporniți
+Restore	Restaurați
+Result	Rezultat
+Resume a Frida session	Reluați o sesiune Frida
+Rizin command	Comandă Rizin
+Rizin debug command	Comandă de depanare Rizin
+Rizin debug session status	Starea sesiunii de depanare Rizin
+Rough guide:	Ghid aproximativ:
+Run	Rulați
+Run a Frida script	Rulați un script Frida
+Run a build command	Rulați o comandă de construire
+Run a scripted Electron session	Rulați o sesiune Electron scriptată
+Run a scripted web session	Rulați o sesiune web scriptată
+Run a tool from the command palette (Ctrl/⌘ K), or pick a finding in the Evidence panel.	Rulați un instrument din paleta de comenzi (Ctrl/⌘ K) sau alegeți o constatare din panoul Dovezi.
+Run and watch a program	Rulați și observați un program
+Run to study	Rulează pentru studiu
+Running	Rulează
+Running processes	Procese în rulare
+Running programs	Programe în rulare
+Running {id}	Rulează {id}
+Runs its tools without asking	Își rulează instrumentele fără să întrebe
+Runs the first-run steps next time.	Rulează pașii de la prima pornire data viitoare.
+Rust program details	Detaliile programului Rust
+SHA-256	SHA-256
+SQLite database contents	Conținutul bazei de date SQLite
+Safety	Siguranță
+Save	Salvați
+Save a picture	Salvați o imagine
+Save a report	Salvați un raport
+Save an asset key	Salvați o cheie de resurse
+Save picture	Salvați imaginea
+Save settings	Salvați setările
+Save the key	Salvați cheia
+Save the picture	Salvați imaginea
+Save the report	Salvați raportul
+Saved	Salvat
+Saved in	Salvat în
+Saves space: copies the program and code, and shares dependencies and media with the project. A shared file rewritten in place changes here too.	Economisește spațiu: copiază programul și codul și partajează dependențele și fișierele media cu proiectul. Un fișier partajat rescris pe loc se schimbă și aici.
+Say what you want	Spuneți ce doriți
+Say what you want first.	Spuneți mai întâi ce doriți.
+This applies once you choose something to recreate above.	Se aplică după ce alegeți mai sus ceva de recreat.
+Say what you want to make, or drop an app or file on the window to look inside it. Everything runs in Clean room mode unless you switch on Deep.	Spuneți ce doriți să creați sau trageți o aplicație ori un fișier pe fereastră pentru a vă uita în interior. Totul rulează în modul Cameră curată, dacă nu activați Aprofundat.
+Screenshot	Captură de ecran
+Screenshot a page	Faceți o captură a unei pagini
+Screenshots of how it should look. The builder opens each one and matches it.	Capturi de ecran cu cum ar trebui să arate. Constructorul o deschide pe fiecare și o reproduce.
+Search for bytes	Căutați octeți
+Search functions	Căutați funcții
+Search strings	Căutați texte
+Sections	Secțiuni
+Security research on software I'm allowed to examine.	Cercetare de securitate pe software pe care am voie să îl examinez.
+See how a page is built: its layout, styles, scripts and the requests it makes.	Vedeți cum este construită o pagină: aspectul, stilurile, scripturile și cererile pe care le face.
+See how a program works: what it does, what it talks to, what's inside.	Vedeți cum funcționează un program: ce face, cu ce comunică, ce conține.
+See what a game packs and save its pictures as PNG files. Only for games you made, or whose owner lets you.	Vedeți ce împachetează un joc și salvați-i imaginile ca fișiere PNG. Doar pentru jocuri create de dvs. sau ai căror proprietari vă permit.
+See what a game packs, and save its pictures as PNG files.	Vedeți ce împachetează un joc și salvați-i imaginile ca fișiere PNG.
+See what a stand-in was asked	Vedeți ce i s-a cerut unui înlocuitor
+See which servers an app talks to, and what it says.	Vedeți cu ce servere comunică o aplicație și ce le spune.
+Seen it	Văzut
+Seen it: read directly from the file, page or capture.	Văzut: citit direct din fișier, pagină sau captură.
+Selected	Selectat
+Selection	Selecție
+Send	Trimiteți
+Send (Enter)	Trimiteți (Enter)
+Send now	Trimiteți acum
+Server address	Adresa serverului
+Session status	Starea sesiunii
+Set a project's asset budget	Setați bugetul de resurse al unui proiect
+Set an AI's folder	Setați dosarul unei AI
+Set an AI's program	Setați programul unei AI
+Set model options	Setați opțiunile modelului
+Set one up	Configurați unul
+Set up a brain…	Configurați un creier…
+Set up a builder	Configurați un constructor
+Settings	Setări
+Show a build's activity	Afișați activitatea unei construiri
+Show a project	Afișați un proiect
+Show folder	Afișați dosarul
+Show me everything	Arată-mi totul
+Show me the proof	Arată-mi dovada
+Show model options	Afișați opțiunile modelului
+Show pinned builds	Afișați construirile fixate
+Show settings	Afișați setările
+Show the answer	Afișați răspunsul
+Show the console	Afișați consola
+Show the folder	Afișați dosarul
+Show the ones that are met	Afișați-le pe cele îndeplinite
+Show the sidebar	Afișați bara laterală
+Show the welcome again	Afișați din nou ecranul de bun venit
+Showing	Se afișează
+Sign in and add the Unity Editor	Autentificați-vă și adăugați Unity Editor
+Sign in and install Unreal Engine	Autentificați-vă și instalați Unreal Engine
+Simple	Simplu
+Simple: say what you want and it's handled for you. Advanced: every tool, the evidence and the logs.	Simplu: spuneți ce doriți și se ocupă de tot. Avansat: toate instrumentele, dovezile și jurnalele.
+Since ADD Craft opened.	De la deschiderea ADD Craft.
+Size	Dimensiune
+Skip setup	Săriți configurarea
+Smart contract interface	Interfața contractului inteligent
+Software I made, bought, or have permission to examine.	Software creat, cumpărat sau pe care am permisiunea să îl examinez.
+Solana program (sBPF)	Program Solana (sBPF)
+Some plugins couldn't be read:	Unele pluginuri nu au putut fi citite:
+Something a program borrows from the operating system or a library, like "open a file".	Ceva ce un program împrumută de la sistemul de operare sau dintr-o bibliotecă, ca „deschide un fișier”.
+Something a program or library offers for other programs to use.	Ceva ce un program sau o bibliotecă oferă altor programe.
+Source	Sursă
+Standard	Standard
+Start	Start
+Start a Frida session	Porniți o sesiune Frida
+Start a GDB session	Porniți o sesiune GDB
+Start a Rizin debug session	Porniți o sesiune de depanare Rizin
+Start a rebuild	Porniți o reconstruire
+Start a stand-in backend	Porniți un backend înlocuitor
+Start an activity	Porniți o activitate
+Start building	Începeți construirea
+Start from them	Porniți de la ele
+Start it	Porniți-l
+Start with Simple mode; you can set up AI later in Settings.	Începeți cu modul Simplu; puteți configura AI mai târziu în Setări.
+Starting…	Se pornește…
+Starting… it opens in its own window.	Se pornește… se deschide în propria fereastră.
+Still working. Bigger jobs can take a few minutes.	Încă lucrează. Sarcinile mai mari pot dura câteva minute.
+Stop	Opriți
+Stop a pinned build	Opriți o construire fixată
+Stop a rebuild	Opriți o reconstruire
+Stop a stand-in backend	Opriți un backend înlocuitor
+Stop generated assets	Opriți resursele generate
+Stop listing {folder}	Nu mai listați {folder}
+Stopped here	Oprit aici
+Stops the current step and sends your notes straight away.	Oprește pasul curent și trimite imediat notele dvs.
+Strings	Texte
+Studio	Studio
+Studio (dark)	Studio (întunecat)
+Studio Light	Studio Luminos
+Study	Studiu
+Study apps by running them	Studiați aplicațiile rulându-le
+Studying	Se studiază
+Studying software to understand it.	Studierea software-ului pentru a-l înțelege.
+Summarise what changed	Rezumați ce s-a schimbat
+Swift types	Tipuri Swift
+Switch Beginner / Experienced	Comutați Începător / Experimentat
+Switch Clean room / Deep	Comutați Cameră curată / Aprofundat
+Switch light / dark theme	Comutați tema luminoasă / întunecată
+Switch target	Schimbați ținta
+System	Sistem
+System services	Servicii de sistem
+Take a texture out of an Unreal game	Extrageți o textură dintr-un joc Unreal
+Take an asset out of a Unity game	Extrageți o resursă dintr-un joc Unity
+Take back a note	Retrageți o notă
+Take back: puts it in the box again	Retrageți: o pune din nou în casetă
+Take files out of an Unreal pak	Extrageți fișiere dintr-un pak Unreal
+Take out packed files	Extrageți fișierele împachetate
+Target	Țintă
+Targets	Ținte
+That folder already has {names}, where ADD Craft keeps its own files. Pick another folder, or move those out first.	Acel dosar conține deja {names}, unde ADD Craft își păstrează propriile fișiere. Alegeți alt dosar sau mutați-le mai întâi.
+That folder is already a project, so it's open now.	Acel dosar este deja un proiect, așa că este deschis acum.
+The Rust toolchain (rustup.rs).	Setul de instrumente Rust (rustup.rs).
+The builder answers its own questions and says what it chose ("I decided: …"), so you can change it.	Constructorul își răspunde singur la întrebări și spune ce a ales („Am decis: …”), ca să puteți schimba.
+The builder makes the game's 3D models and textures from descriptions of original designs, paid from your fal.ai account. Models are low-poly so the game runs fast. A textured model costs {model} and a picture {picture}. Each project has a {budget} budget, and you're asked before it goes over. The key is kept in your system keychain.	Constructorul creează modelele 3D și texturile jocului din descrieri ale unor designuri originale, plătite din contul dvs. fal.ai. Modelele sunt low-poly, ca jocul să ruleze repede. Un model texturat costă {model}, iar o imagine {picture}. Fiecare proiect are un buget de {budget} și sunteți întrebat înainte să fie depășit. Cheia este păstrată în portchei-ul sistemului.
+The builder reads them (code, notes, pictures) and builds the app in a new app folder beside them. Your files stay as they are.	Constructorul le citește (cod, note, imagini) și construiește aplicația într-un dosar app nou, lângă ele. Fișierele dvs. rămân neschimbate.
+The builder will decide its questions and tell you what it chose.	Constructorul va decide singur întrebările și vă va spune ce a ales.
+The builder works on these files directly and keeps what works. ADD Craft adds a few records of its own beside them.	Constructorul lucrează direct pe aceste fișiere și păstrează ce funcționează. ADD Craft adaugă lângă ele câteva înregistrări proprii.
+The builder's questions	Întrebările constructorului
+The builder's questions come to you as cards, and it waits for your answer.	Întrebările constructorului vă vin ca fișe, iar el așteaptă răspunsul dvs.
+The builder's questions will come to you.	Întrebările constructorului vă vor fi adresate.
+The built-in engines still show you everything they find.	Motoarele încorporate vă arată în continuare tot ce găsesc.
+The clipboard can't be read:	Clipboardul nu poate fi citit:
+The code	Codul
+The code format Android apps use.	Formatul de cod folosit de aplicațiile Android.
+The coding agent's estimate at API prices, not your bill. A subscription isn't charged this.	Estimarea agentului de programare la prețurile API, nu factura dvs. Un abonament nu este taxat cu această sumă.
+The download keeps going in the background.	Descărcarea continuă în fundal.
+The first instruction a program runs when it starts.	Prima instrucțiune pe care o rulează un program când pornește.
+The full toolset, evidence and logs.	Setul complet de instrumente, dovezile și jurnalele.
+The installer is open. Follow its steps, then come back here.	Programul de instalare este deschis. Urmați-i pașii, apoi reveniți aici.
+The lowest-level human-readable form of machine code: one small instruction per line.	Cea mai simplă formă de cod mașină lizibilă de om: o instrucțiune mică pe fiecare rând.
+The names were removed from the program before it was shipped, so we have to work them out.	Numele au fost eliminate din program înainte de livrare, așa că trebuie să le deducem.
+The packed contents of an Electron app (a website inside a desktop app)	Conținutul împachetat al unei aplicații Electron (un site într-o aplicație desktop)
+The pasted picture wasn't attached: another screen was opened meanwhile.	Imaginea lipită nu a fost atașată: între timp s-a deschis alt ecran.
+The picture on the clipboard is too large.	Imaginea din clipboard este prea mare.
+The program's machine code written out as one tiny instruction per line.	Codul mașină al programului, scris ca o instrucțiune mică pe fiecare rând.
+The project's name and round	Numele și runda proiectului
+The raw result	Rezultatul brut
+The smallest unit of data in a file: a number from 0 to 255.	Cea mai mică unitate de date dintr-un fișier: un număr de la 0 la 255.
+The smallest units of data in a file: numbers from 0 to 255.	Cele mai mici unități de date dintr-un fișier: numere de la 0 la 255.
+The {name} view isn't available yet in this build.	Vizualizarea {name} nu este încă disponibilă în această versiune.
+The {} view isn't available yet in this build.	Vizualizarea {} nu este încă disponibilă în această versiune.
+Theme	Temă
+There's no /{name} command. You can use {commands}.	Nu există comanda /{name}. Puteți folosi {commands}.
+There's no AI brain set up yet, so here's what the built-in engines found:	Încă nu este configurat niciun creier AI, așa că iată ce au găsit motoarele încorporate:
+There's no picture on the clipboard to paste.	Nu există nicio imagine în clipboard de lipit.
+They're my app: edit them in place	Sunt aplicația mea: editați-le pe loc
+Things a program borrows from the operating system or libraries, like "open a file" or "draw a window".	Lucruri pe care un program le împrumută de la sistemul de operare sau din biblioteci, ca „deschide un fișier” sau „desenează o fereastră”.
+Things a program or library offers for other programs to use.	Lucruri pe care un program sau o bibliotecă le oferă altor programe.
+Things we couldn't establish yet are listed here, with what would settle them.	Lucrurile pe care încă nu le-am putut stabili sunt listate aici, cu ce le-ar lămuri.
+This answer won't be there after a restart:	Acest răspuns nu va mai fi aici după o repornire:
+This build stopped part-way	Această construire s-a oprit la jumătatea drumului
+This can't be undone.	Acțiunea nu poate fi anulată.
+This folder already has files	Acest dosar conține deja fișiere
+This is a big one. You can leave this open and come back later.	Este unul mare. Puteți lăsa asta deschis și reveni mai târziu.
+This is outside what the builder may do on its own. Nothing happens until you say so.	Aceasta depășește ce are voie constructorul să facă singur. Nu se întâmplă nimic până nu spuneți dvs.
+This keeps going in the background, and each download is checked against its publisher's checksum before it's used.	Continuă în fundal, iar fiecare descărcare este verificată cu suma de control a editorului înainte de folosire.
+This project is waiting its turn. Send your message once it starts.	Acest proiect își așteaptă rândul. Trimiteți mesajul după ce pornește.
+This runs code from the target or changes a device. Clicking Run is your OK.	Aceasta rulează cod din țintă sau modifică un dispozitiv. Clicul pe Rulați înseamnă acordul dvs.
+This runs code from the target or changes a device. Nothing runs until you say so.	Aceasta rulează cod din țintă sau modifică un dispozitiv. Nu rulează nimic până nu spuneți dvs.
+This tool takes no settings.	Acest instrument nu are setări.
+This updates by itself when it's done.	Se actualizează singur când s-a terminat.
+This view arrives with the next engines. The Hex and Result views work today.	Această vizualizare vine odată cu următoarele motoare. Vizualizările Hex și Rezultat funcționează deja.
+Those aren't pictures we can use (PNG, JPEG, WebP or GIF, up to 20 MB).	Acestea nu sunt imagini pe care le putem folosi (PNG, JPEG, WebP sau GIF, până la 20 MB).
+Time spent	Timp petrecut
+Tip: press Ctrl/⌘ K to run any tool.	Sfat: apăsați Ctrl/⌘ K pentru a rula orice instrument.
+Tokens	Tokeni
+Tools may now run code from what you open without asking. Turn this back on unless you're sure.	Instrumentele pot rula acum cod din ce deschideți, fără să întrebe. Reactivați această opțiune dacă nu sunteți sigur.
+Tools that run code from a target or change a phone always ask first, unless you allowed them for a project.	Instrumentele care rulează cod dintr-o țintă sau modifică un telefon întreabă mereu mai întâi, dacă nu le-ați permis pentru un proiect.
+Trace a UI action	Urmăriți o acțiune din interfață
+Trace a feature	Urmăriți o funcționalitate
+Try again	Încercați din nou
+Try asking	Încercați să întrebați
+Try it out, then ask below for any changes.	Încercați-o, apoi cereți mai jos orice modificare.
+Turn a program's machine code back into something that reads like source code. It's a reconstruction, not the original.	Transformați codul mașină al unui program înapoi în ceva care se citește ca un cod sursă. Este o reconstrucție, nu originalul.
+Turn off	Dezactivați
+Turn off an AI	Dezactivați o AI
+Turn on	Activați
+Turn on Deep mode	Activați modul Aprofundat
+Turn on an AI	Activați o AI
+Turning a plugin on or off takes effect from the next start.	Activarea sau dezactivarea unui plugin are efect de la următoarea pornire.
+Type a command or tool…	Tastați o comandă sau un instrument…
+Type the website's address:	Tastați adresa site-ului:
+Type your question after /btw.	Tastați întrebarea după /btw.
+Unity assets	Resurse Unity
+Unity bundle	Pachet Unity
+Unity's own installer. It only opens if Unity's signature checks out.	Programul de instalare propriu Unity. Se deschide doar dacă semnătura Unity este validă.
+Unknown	Necunoscut
+Unknown: we couldn't establish this yet.	Necunoscut: încă nu am putut stabili asta.
+Unknowns	Necunoscute
+Unload a Frida script	Descărcați un script Frida
+Unreal IoStore	Unreal IoStore
+Unreal builds games with Apple's Xcode, free in the App Store.	Unreal construiește jocuri cu Xcode de la Apple, gratuit în App Store.
+Unreal is here, but it also needs Visual Studio's C++ tools.	Unreal este aici, dar are nevoie și de instrumentele C++ din Visual Studio.
+Unreal pak	Pak Unreal
+Update a finding	Actualizați o constatare
+Update a hypothesis	Actualizați o ipoteză
+Update an open question	Actualizați o întrebare deschisă
+Update the checklist	Actualizați lista de verificare
+Update the plan	Actualizați planul
+Use	Folosiți
+Use an API key…	Folosiți o cheie API…
+Use as a goal	Folosiți ca obiectiv
+Use the projects folder	Folosiți dosarul de proiecte
+Use this	Folosiți acesta
+Use {name}	Folosiți {name}
+Value flow	Fluxul valorilor
+About	Despre
+Version	Versiune
+Waiting	În așteptare
+Waiting for another build to finish: this one starts next.	Se așteaptă terminarea altei construiri: aceasta pornește următoarea.
+Waiting for other builds to finish: {n} in line.	Se așteaptă terminarea altor construiri: {n} la rând.
+Waiting: the builder reads it at its next step. Up arrow to edit.	În așteptare: constructorul o citește la pasul următor. Săgeată sus pentru editare.
+Waiting: the builder reads these at its next step. Up arrow to edit the last.	În așteptare: constructorul le citește la pasul următor. Săgeată sus pentru a o edita pe ultima.
+Want answers in plain words?	Doriți răspunsuri în cuvinte simple?
+Watch a Mac app's calls	Urmăriți apelurile unei aplicații Mac
+Watch a page over time	Urmăriți o pagină în timp
+We didn't find an AI on this computer yet	Încă nu am găsit o AI pe acest calculator
+We list the web addresses and messages we can see inside it. Watching it live needs your OK first.	Listăm adresele web și mesajele pe care le putem vedea în interior. Observarea în direct necesită mai întâi acordul dvs.
+We only read it; nothing runs. Every answer shows how sure we are.	Doar îl citim; nu rulează nimic. Fiecare răspuns arată cât de siguri suntem.
+WebAssembly module	Modul WebAssembly
+WebAssembly: fast compiled code that runs inside web browsers.	WebAssembly: cod compilat rapid care rulează în browsere web.
+Website address	Adresa site-ului
+Website pages	Paginile site-ului
+Websites	Site-uri web
+Welcome	Bun venit
+What a new game may spend on generated pictures and 3D models before you're asked. Each project keeps its own.	Cât poate cheltui un joc nou pe imagini și modele 3D generate înainte să fiți întrebat. Fiecare proiect își păstrează propriul buget.
+What a program exports	Ce exportă un program
+What a program imports	Ce importă un program
+What are its main parts?	Care sunt părțile sale principale?
+What brings you here?	Ce vă aduce aici?
+What can ADD Craft do?	Ce poate face ADD Craft?
+What data was sent?	Ce date au fost trimise?
+What do you want to look inside?	În ce doriți să vă uitați?
+What do you want to make?	Ce doriți să creați?
+What do you want to recreate?	Ce doriți să recreați?
+What does it need from the page?	De ce are nevoie de la pagină?
+What does it send over the internet?	Ce trimite pe internet?
+What does this app do?	Ce face această aplicație?
+What does this app store?	Ce stochează această aplicație?
+What does this contract do?	Ce face acest contract?
+What does this module do?	Ce face acest modul?
+What does this program do?	Ce face acest program?
+What does {what} do?	Ce face {what}?
+What happened in this build	Ce s-a întâmplat în această construire
+What is it	Ce este
+What is this?	Ce este asta?
+What it calls	Ce apelează
+What kind of file is this?	Ce fel de fișier este acesta?
+What permissions does it ask for?	Ce permisiuni cere?
+What pictures and textures are made with.	Cu ce se creează imaginile și texturile.
+What settings are in here?	Ce setări sunt aici?
+What tables are in here?	Ce tabele sunt aici?
+What we couldn't check	Ce nu am putut verifica
+What would you like to find out?	Ce ați dori să aflați?
+What would you like to know about {name}?	Ce ați dori să știți despre {name}?
+What's at this address	Ce se află la această adresă
+What's in this folder?	Ce este în acest dosar?
+What's inside this archive?	Ce conține această arhivă?
+Whatever Settings → AI builds with.	Orice folosește Setări → AI pentru construire.
+When a folder you pick has files	Când un dosar ales conține fișiere
+When the builder needs a choice made: show it to you and wait, or let it decide and say what it chose. Each project can choose for itself under its prompt box.	Când constructorul trebuie să aleagă: să vă arate alegerea și să aștepte, sau să decidă singur și să spună ce a ales. Fiecare proiect poate alege separat, sub caseta de mesaj.
+When you rebuild an app or game, start it once to picture its window and compare the rebuild with it. It runs that program.	Când reconstruiți o aplicație sau un joc, porniți-l o dată pentru a-i surprinde fereastra și a compara reconstruirea cu ea. Programul respectiv rulează.
+Where am I	Unde sunt
+Where is Ghidra installed?	Unde este instalat Ghidra?
+Where is the program?	Unde este programul?
+Where should new projects go?	Unde să meargă proiectele noi?
+Where we found it	Unde am găsit-o
+Whether they're the app to edit in place, or material the app starts from beside them.	Dacă sunt aplicația de editat pe loc sau materialul de la care pornește aplicația, lângă ele.
+Which AI answers your questions	Ce AI vă răspunde la întrebări
+Which file is the main program?	Care fișier este programul principal?
+Which files does it read or write?	Ce fișiere citește sau scrie?
+Which function is this in	În ce funcție se află
+Which servers does it talk to?	Cu ce servere comunică?
+Which servers were contacted?	Ce servere au fost contactate?
+Which websites does it load?	Ce site-uri încarcă?
+Who builds what you make	Cine construiește ce creați
+Who calls it	Cine o apelează
+Who can move funds?	Cine poate muta fonduri?
+Who signed this Windows program	Cine a semnat acest program Windows
+Who uses this Android class?	Cine folosește această clasă Android?
+Who uses this Java class?	Cine folosește această clasă Java?
+Why we ask	De ce întrebăm
+Window / focus info	Informații despre fereastră / focalizare
+Windows resources	Resurse Windows
+Wireshark tools check	Verificarea instrumentelor Wireshark
+Without it, Deep mode uses ADD Craft's own decompiler, which is rougher.	Fără el, modul Aprofundat folosește decompilatorul propriu ADD Craft, care este mai grosier.
+Work out a copy's size	Calculați dimensiunea unei copii
+Work out what an installed app is built on	Aflați pe ce este construită o aplicație instalată
+Workbench	Atelier
+Worked it out	Dedus
+Worked it out: computed step by step from things we saw.	Dedus: calculat pas cu pas din lucruri pe care le-am văzut.
+Worked through {n} steps	S-au parcurs {n} pași
+Working on it	Se lucrează
+Working on your answer	Se lucrează la răspuns
+Working out how much space a copy takes…	Se calculează cât spațiu ocupă o copie…
+Working…	Se lucrează…
+Working… ({n} steps so far)	Se lucrează… ({n} pași până acum)
+Write a project file	Scrieți un fișier de proiect
+Write a readable report	Scrieți un raport lizibil
+Write comment	Scrieți un comentariu
+Write inline comment	Scrieți un comentariu în linie
+Write pseudo-C to a folder	Scrieți pseudo-C într-un dosar
+Write the brief	Scrieți rezumatul
+Write the handoff	Scrieți predarea
+Wrote {what} to {}	S-a scris {what} în {}
+You answered: {a}	Ați răspuns: {a}
+You can add a Claude, ChatGPT or OpenRouter key, a local model (Ollama, LM Studio) or an agent you already use, later in Settings → AI.	Puteți adăuga mai târziu, în Setări → AI, o cheie Claude, ChatGPT sau OpenRouter, un model local (Ollama, LM Studio) sau un agent pe care îl folosiți deja.
+You chose:	Ați ales:
+You're all set	Totul este pregătit
+Your app is ready	Aplicația dvs. este gata
+Your brains	Creierele dvs.
+Your fal.ai key	Cheia dvs. fal.ai
+Your game is ready	Jocul dvs. este gata
+Your message wasn't sent: another project was opened while its pictures were copied.	Mesajul nu a fost trimis: s-a deschis alt proiect în timp ce se copiau imaginile.
+Your own tool installs (optional)	Instalările proprii de instrumente (opțional)
+Your project starts as soon as it's done.	Proiectul dvs. pornește imediat ce se termină.
+Your version	Versiunea dvs.
+Your website is ready	Site-ul dvs. este gata
+a new folder in {dir}	un dosar nou în {dir}
+a picture	o imagine
+about ${n}	aproximativ ${n}
+address, e.g. http://192.168.1.20:11434/v1	adresă, de ex. http://192.168.1.20:11434/v1
+and {n} more	și încă {n}
+arguments (optional)	argumente (opțional)
+call graph	graful apelurilor
+clean room	cameră curată
+command, https:// address or .wasm file	comandă, adresă https:// sau fișier .wasm
+deep mode	mod aprofundat
+entry point	punct de intrare
+files	fișiere
+findings	constatări
+first run	prima pornire
+found on this computer; set up when you start	găsit pe acest calculator; configurat când porniți
+from the builder's own memory of the build	din memoria proprie a constructorului despre construire
+from the project's files	din fișierele proiectului
+id, e.g. docs	id, de ex. docs
+is required	este obligatoriu
+isn't available yet	nu este încă disponibil
+job result	rezultatul sarcinii
+job {title} panicked: {what}	sarcina {title} a eșuat neașteptat: {what}
+just now	chiar acum
+managed	gestionat
+model (optional)	model (opțional)
+must be a number	trebuie să fie un număr
+must be a whole number	trebuie să fie un număr întreg
+name, e.g. Studio box	nume, de ex. Calculatorul din studio
+number	număr
+objdump output	ieșire objdump
+or start with /btw to just ask	sau începeți cu /btw pentru a doar întreba
+pinned builds couldn't be read: {}	construirile fixate nu au putut fi citite: {}
+say how to use the files there	spuneți cum să fie folosite fișierele de acolo
+scene	scenă
+scenes	scene
+source map	hartă sursă
+start page	pagina de start
+the app is built beside your files, starting from them	aplicația este construită lângă fișierele dvs., pornind de la ele
+the built-in engines	motoarele încorporate
+the prompt box changed height	caseta de mesaj și-a schimbat înălțimea
+title bar	bara de titlu
+under $0.01	sub $0.01
+yesterday	ieri
+your files there are the app, edited in place	fișierele dvs. de acolo sunt aplicația, editată pe loc
+{:.1} GB	{:.1} GB
+{:.1}M	{:.1}M
+{backend}: {input_tokens} in / {output_tokens} out{cost}	{backend}: {input_tokens} intrare / {output_tokens} ieșire{cost}
+{cost} (estimate)	{cost} (estimare)
+{c} · {size}	{c} · {size}
+{done} of {all} done	{done} din {all} gata
+{gb} GB for bigger ones	{gb} GB pentru cele mai mari
+{gb} GB for programs up to {size}	{gb} GB pentru programe de până la {size}
+{gb} GB up to {size}	{gb} GB până la {size}
+{held} of {n} requirements met	{held} din {n} cerințe îndeplinite
+{id} · {summary}	{id} · {summary}
+{in} in, {out} out.	{in} intrare, {out} ieșire.
+{k}: {s}	{k}: {s}
+{lbl}  {}	{lbl}  {}
+{line}, and {n} more	{line} și încă {n}
+{mb} MB	{mb} MB
+{name} builds what you make.	{name} construiește ce creați.
+{name} builds what you make; answers come from {brain}.	{name} construiește ce creați; răspunsurile vin de la {brain}.
+{name} can't be attached: a message takes pictures up to 20 MB.	{name} nu poate fi atașat: un mesaj acceptă imagini de până la 20 MB.
+{name} can't be attached: it isn't a PNG, JPEG, GIF or WebP picture.	{name} nu poate fi atașat: nu este o imagine PNG, JPEG, GIF sau WebP.
+{name} can't be kept to only reading, so it isn't asked questions. Ask with Claude Code, or with an AI that has an API key.	{name} nu poate fi limitat doar la citire, așa că nu i se pun întrebări. Întrebați cu Claude Code sau cu o AI care are cheie API.
+{name} is ready	{name} este gata
+{name} is ready.	{name} este gata.
+{name} isn't available yet in this build.	{name} nu este încă disponibil în această versiune.
+{name} isn't on this computer yet.	{name} nu este încă pe acest calculator.
+{name} key	Cheie {name}
+{n} actions done so far	{n} acțiuni făcute până acum
+{n} days ago	acum {n} zile
+{n} h ago	acum {n} h
+{n} item(s)	{n} element(e)
+{n} job(s) running	{n} sarcin(i) în rulare
+{n} min ago	acum {n} min
+{n} picture(s) to match.	{n} imagine(i) de reprodus.
+{n} step(s) didn't work and were retried or skipped.	{n} pas(i) nu au funcționat și au fost reluați sau săriți.
+{n} tokens	{n} tokeni
+{n} · ${spent:.2} of ${budget:.2}	{n} · ${spent:.2} din ${budget:.2}
+{n} · ${spent} of ${budget}	{n} · ${spent} din ${budget}
+{scenes} {}	{scenes} {}
+{text}, {}	{text}, {}
+{title} hit a bug and stopped safely. ({what})	{title} a întâlnit o eroare și s-a oprit în siguranță. ({what})
+{title} {id}	{title} {id}
+{title} · {:.0}%	{title} · {:.0}%
+{tool} finished	{tool} s-a terminat
+{tool}: {}	{tool}: {}
+{what} panicked: {msg}	{what} a eșuat neașteptat: {msg}
+{} GB	{} GB
+{} isn't available yet in this build.	{} nu este încă disponibil în această versiune.
+{} item(s)	{} element(e)
+{} key	Cheie {}
+{} report.md	{} report.md
+{} {name}	{} {name}
+{} {said}	{} {said}
+{} {then}	{} {then}
+{} {v}	{} {v}
+{} {why}	{} {why}
+{} {} · {}{cost}	{} {} · {}{cost}
+{} · {mode}	{} · {mode}
+{}: {e}	{}: {e}
+{}: {some}{more}.	{}: {some}{more}.
+{}: {state}	{}: {state}
+{}h {:02}m	{}h {:02}m
+{}m {:02}s	{}m {:02}s
+— use the filter to find the rest.	— folosiți filtrul pentru a găsi restul.
+… {n} more	… încă {n}
+… {n} older	… încă {n} mai vechi
+… {} more	… încă {}
+… {} older	… încă {} mai vechi
+← Back	← Înapoi
+↑↓ to move · Enter to run · Esc to close	↑↓ pentru deplasare · Enter pentru rulare · Esc pentru închidere
+Providers	Furnizori
+Harnesses	Agenți
+Nothing of this kind was found.	Nu s-a găsit nimic de acest tip.
+Another model	Alt model
+Fold a project's plan	Restrângeți planul unui proiect
+Fold the plan	Restrângeți planul
+The Claude desktop app is installed, but building needs Claude Code, its separate command-line tool. Install Claude Code, sign in to it once in a terminal, then look again.	Aplicația desktop Claude este instalată, dar construirea are nevoie de Claude Code, instrumentul său separat din linia de comandă. Instalați Claude Code, autentificați-vă o dată într-un terminal, apoi căutați din nou.
+Unreal is here, but its bundled Clang C++ toolchain wasn't found.	Unreal este aici, dar setul său de instrumente Clang C++ inclus nu a fost găsit.
+Add Unreal's Linux C++ toolchain	Adăugați setul de instrumente C++ Unreal pentru Linux
+Run Engine/Build/BatchFiles/Linux/SetupToolchain.sh in the engine folder to install its bundled Clang toolchain. If you built Unreal from source, Setup.sh downloads the native toolchain instead. A system Clang may not match the engine's version.	Rulați Engine/Build/BatchFiles/Linux/SetupToolchain.sh în dosarul motorului pentru a instala setul de instrumente Clang inclus. Dacă ați construit Unreal din sursă, Setup.sh descarcă în schimb setul de instrumente nativ. Un Clang de sistem s-ar putea să nu corespundă versiunii motorului.
+Unreal is here, but it also needs Xcode.	Unreal este aici, dar are nevoie și de Xcode.
+About 60 GB, an Epic Games account, and Xcode.	Aproximativ 60 GB, un cont Epic Games și Xcode.
+File	Fișier
+View	Vizualizare
+Window	Fereastră
+Help	Ajutor
+Command palette	Paleta de comenzi
+ADD Craft on GitHub	ADD Craft pe GitHub
+Report a problem…	Raportați o problemă…
+Quit ADD Craft	Ieșiți din ADD Craft
+About ADD Craft	Despre ADD Craft
+Services	Servicii
+Hide ADD Craft	Ascundeți ADD Craft
+Hide others	Ascundeți celelalte
+Show all	Afișați toate
+Close window	Închideți fereastra
+Full screen	Ecran complet
+Zoom	Zoom
+Bring all to front	Aduceți toate în față
+Drag to give the plan more or less room; double-click to reset	Trageți pentru a da planului mai mult sau mai puțin spațiu; dublu clic pentru resetare
+Copy the message	Copiați mesajul
+Copy the version	Copiați versiunea
+Choose what the builder's approvals get	Alegeți ce primesc aprobările constructorului
+Reading the web	Citirea de pe web
+Other commands	Alte comenzi
+Files outside the project	Fișiere din afara proiectului
+Pushing and publishing	Trimitere și publicare
+Deleting outside the project	Ștergere în afara proiectului
+System changes	Modificări de sistem
+Other tools	Alte instrumente
+Allow	Permiteți
+Ask	Întrebați
+Refuse	Refuzați
+After /approvals, type a kind and allow, ask, refuse or default, like /approvals publish ask. Kinds: {kinds}.	După /approvals, tastați un tip și allow, ask, refuse sau default, ca /approvals publish ask. Tipuri: {kinds}.
+There's no kind called {name}. Kinds: {kinds}.	Nu există niciun tip numit {name}. Tipuri: {kinds}.
+Approvals	Aprobări
+In this project, {kind}: {choice}.	În acest proiect, {kind}: {choice}.
+Couldn't change the approvals:	Nu s-au putut schimba aprobările:
+What the builder may do without asking you, in this project.	Ce poate face constructorul fără să vă întrebe, în acest proiect.
+Default follows Auto mode: with it on, what can be undone goes ahead and the rest is refused; with it off, the builder asks.	Implicit urmează modul automat: activat, ce poate fi anulat continuă, iar restul este refuzat; dezactivat, constructorul întreabă.
+Connecting to {name}… {seconds} s	Se conectează la {name}… {seconds} s
+Stopped adding {name}.	S-a oprit adăugarea {name}.
+It isn't there any more, so {program} runs in its place.	Nu mai este acolo, așa că rulează {program} în locul său.
+Use it	Folosiți-l
+ArtCraft Launcher manages this app's version. Change its version there.	ArtCraft Launcher gestionează versiunea acestei aplicații. Schimbați-i versiunea acolo.
+Check again	Verificați din nou
+Check for Updates	Căutați actualizări
+Check for Updates…	Căutați actualizări…
+Checking for updates…	Se caută actualizări…
+Couldn't check for updates: {error}	Nu s-au putut căuta actualizări: {error}
+Downloading and verifying the update…	Se descarcă și se verifică actualizarea…
+No installer is available for this platform.	Nu există program de instalare pentru această platformă.
+Releases	Lansări
+Save your work and stop running tasks before installing an update.	Salvați-vă munca și opriți sarcinile în rulare înainte de a instala o actualizare.
+The update failed: {error}	Actualizarea a eșuat: {error}
+The update worker stopped unexpectedly. Try checking again.	Procesul de actualizare s-a oprit neașteptat. Încercați să verificați din nou.
+This installation is managed externally. Update it with its package manager or open Releases.	Această instalare este gestionată extern. Actualizați-o cu managerul de pachete sau deschideți Lansări.
+Update and restart	Actualizați și reporniți
+Update ready. Restarting…	Actualizare pregătită. Se repornește…
+Updated to {version}.	Actualizat la {version}.
+Use Releases or your package manager to update this installation.	Folosiți Lansări sau managerul de pachete pentru a actualiza această instalare.
+You're up to date.	Aveți cea mai nouă versiune.
+{version} is available.	{version} este disponibilă.
+Forget a website sign-in	Uitați autentificarea pe un site
+Sign in to a website	Autentificați-vă pe un site
+Some shared files could not be hard-linked and were copied instead ({size}).	Unele fișiere partajate nu au putut fi legate fizic și au fost copiate ({size}).
+This server lists several chat models. Choose one:	Acest server listează mai multe modele de chat. Alegeți unul:
+Choose a model	Alegeți un model
+Ghidra is analysing the original. Pausing doesn't stop it, so nothing is lost.	Ghidra analizează originalul. Pauza nu îl oprește, așa că nu se pierde nimic.
+Stop the analysis	Opriți analiza
+Ghidra stays off for this project until your next request, which starts it again from the beginning. Until then, decompiling uses the built-in engine.	Ghidra rămâne oprit pentru acest proiect până la următoarea cerere, care îl pornește din nou de la început. Până atunci, decompilarea folosește motorul încorporat.
+Stop Ghidra's analysis	Opriți analiza Ghidra
+The AI chosen for this project ({saved}) is turned off or no longer set up. {used} builds instead.	AI aleasă pentru acest proiect ({saved}) este dezactivată sau nu mai este configurată. Construiește {used} în schimb.

@@ -35,6 +35,7 @@ pub static LANGUAGES: &[LangInfo] = &[
     LangInfo { code: "ka", name: "ქართული", source: catalog!("ka") },
     LangInfo { code: "fr", name: "Français", source: catalog!("fr") },
     LangInfo { code: "it", name: "Italiano", source: catalog!("it") },
+    LangInfo { code: "ro", name: "Română", source: catalog!("ro") },
     LangInfo { code: "ja", name: "日本語", source: catalog!("ja") },
     LangInfo { code: "zh-hans", name: "简体中文", source: catalog!("zh-hans") },
     LangInfo { code: "zh-hant", name: "繁體中文", source: catalog!("zh-hant") },
