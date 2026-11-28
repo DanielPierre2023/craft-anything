@@ -1319,14 +1319,14 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything"
+name = "add-craft"
 version = "0.6.1"
 dependencies = [
- "craft-anything-ai",
- "craft-anything-engine",
- "craft-anything-platform",
- "craft-anything-setup",
- "craft-anything-ui-egui",
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-platform",
+ "add-craft-setup",
+ "add-craft-ui-egui",
  "eframe",
  "log",
  "rfd",
@@ -1335,16 +1335,16 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-ai"
+name = "add-craft-ai"
 version = "0.6.1"
 dependencies = [
  "base64 0.22.1",
- "craft-anything-engine",
- "craft-anything-engines",
- "craft-anything-evidence",
- "craft-anything-formats",
- "craft-anything-platform",
- "craft-anything-testkit",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
+ "add-craft-testkit",
  "dirs",
  "keyring",
  "log",
@@ -1359,30 +1359,30 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-analysis"
+name = "add-craft-analysis"
 version = "0.6.1"
 dependencies = [
- "craft-anything-disasm",
- "craft-anything-evidence",
- "craft-anything-formats",
- "craft-anything-js",
- "craft-anything-testkit",
+ "add-craft-disasm",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-js",
+ "add-craft-testkit",
  "serde",
  "serde_json",
 ]
 
 [[package]]
-name = "craft-anything-cli"
+name = "add-craft-cli"
 version = "0.6.1"
 dependencies = [
  "clap",
- "craft-anything-ai",
- "craft-anything-engine",
- "craft-anything-engines",
- "craft-anything-evidence",
- "craft-anything-mcp",
- "craft-anything-platform",
- "craft-anything-setup",
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-mcp",
+ "add-craft-platform",
+ "add-craft-setup",
  "ctrlc",
  "log",
  "serde",
@@ -1392,11 +1392,11 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-disasm"
+name = "add-craft-disasm"
 version = "0.6.1"
 dependencies = [
- "craft-anything-formats",
- "craft-anything-testkit",
+ "add-craft-formats",
+ "add-craft-testkit",
  "iced-x86",
  "serde",
  "serde_json",
@@ -1406,19 +1406,19 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-engine"
+name = "add-craft-engine"
 version = "0.6.1"
 dependencies = [
  "base64 0.22.1",
  "bitflags 2.13.2",
- "craft-anything-analysis",
- "craft-anything-disasm",
- "craft-anything-engines",
- "craft-anything-evidence",
- "craft-anything-formats",
- "craft-anything-js",
- "craft-anything-platform",
- "craft-anything-testkit",
+ "add-craft-analysis",
+ "add-craft-disasm",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-js",
+ "add-craft-platform",
+ "add-craft-testkit",
  "craft-sniff",
  "dirs",
  "hex",
@@ -1438,14 +1438,14 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-engines"
+name = "add-craft-engines"
 version = "0.6.1"
 dependencies = [
  "base64 0.22.1",
- "craft-anything-evidence",
- "craft-anything-formats",
- "craft-anything-platform",
- "craft-anything-testkit",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
+ "add-craft-testkit",
  "hex",
  "log",
  "rcgen",
@@ -1463,7 +1463,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-evidence"
+name = "add-craft-evidence"
 version = "0.6.1"
 dependencies = [
  "hex",
@@ -1474,12 +1474,12 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-formats"
+name = "add-craft-formats"
 version = "0.6.1"
 dependencies = [
  "bzip2-rs",
  "craft-android-res",
- "craft-anything-testkit",
+ "add-craft-testkit",
  "craft-dds",
  "craft-dex",
  "craft-elf",
@@ -1517,11 +1517,11 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-js"
+name = "add-craft-js"
 version = "0.6.1"
 dependencies = [
- "craft-anything-formats",
- "craft-anything-testkit",
+ "add-craft-formats",
+ "add-craft-testkit",
  "hex",
  "oxc_allocator",
  "oxc_ast",
@@ -1538,12 +1538,12 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-mcp"
+name = "add-craft-mcp"
 version = "0.6.1"
 dependencies = [
- "craft-anything-engine",
- "craft-anything-evidence",
- "craft-anything-platform",
+ "add-craft-engine",
+ "add-craft-evidence",
+ "add-craft-platform",
  "craft-jsonrpc",
  "craft-mcp-server",
  "log",
@@ -1553,10 +1553,10 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-platform"
+name = "add-craft-platform"
 version = "0.6.1"
 dependencies = [
- "craft-anything-evidence",
+ "add-craft-evidence",
  "hex",
  "log",
  "nix 0.31.3",
@@ -1575,14 +1575,14 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-setup"
+name = "add-craft-setup"
 version = "0.6.1"
 dependencies = [
- "craft-anything-engine",
- "craft-anything-engines",
- "craft-anything-evidence",
- "craft-anything-formats",
- "craft-anything-platform",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
  "log",
  "schemars",
  "serde",
@@ -1594,7 +1594,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-testkit"
+name = "add-craft-testkit"
 version = "0.6.1"
 dependencies = [
  "miniz_oxide 0.8.9",
@@ -1607,16 +1607,16 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-ui-egui"
+name = "add-craft-ui-egui"
 version = "0.6.1"
 dependencies = [
  "arboard",
- "craft-anything-ai",
- "craft-anything-engine",
- "craft-anything-engines",
- "craft-anything-platform",
- "craft-anything-setup",
- "craft-anything-testkit",
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-platform",
+ "add-craft-setup",
+ "add-craft-testkit",
  "craft-update",
  "eframe",
  "egui",
@@ -1633,12 +1633,12 @@ dependencies = [
 ]
 
 [[package]]
-name = "craft-anything-web"
+name = "add-craft-web"
 version = "0.6.1"
 dependencies = [
- "craft-anything-analysis",
- "craft-anything-evidence",
- "craft-anything-formats",
+ "add-craft-analysis",
+ "add-craft-evidence",
+ "add-craft-formats",
  "eframe",
  "egui",
  "log",
@@ -9304,7 +9304,7 @@ checksum = "ec7a2a501ed189703dba8b08142f057e887dfc4b2cc4db2d343ac6376ba3e0b9"
 name = "xtask"
 version = "0.6.1"
 dependencies = [
- "craft-anything-engine",
+ "add-craft-engine",
  "proc-macro2",
  "serde_json",
  "syn 2.0.119",

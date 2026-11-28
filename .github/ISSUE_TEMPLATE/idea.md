@@ -1,6 +1,6 @@
 ---
 name: An idea
-about: Something Craft Anything should do, study or make
+about: Something ADD Craft should do, study or make
 labels: idea
 ---
 

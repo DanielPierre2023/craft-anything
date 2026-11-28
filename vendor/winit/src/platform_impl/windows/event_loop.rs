@@ -2404,7 +2404,7 @@ unsafe fn public_window_callback_inner(
                     conservative_rect
                 };
             }
-            // Craft Anything patch, from upstream rust-windowing/winit#4341 (0.31): the adjustment
+            // ADD Craft patch, from upstream rust-windowing/winit#4341 (0.31): the adjustment
             // above is for Windows 10 only. On Windows 11 it moved a window dragged onto a screen
             // with different scaling back onto the old one, so it couldn't cross (#4041).
             let windows_10 = super::dark_mode::WIN10_BUILD_VERSION.is_some_and(|v| v < 22000);

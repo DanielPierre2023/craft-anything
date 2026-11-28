@@ -3,11 +3,11 @@
 
 use crate::state::{CenterTab, ChatItem, Fill, RailKind, RightTab, Screen};
 use crate::{CraftApp, TargetInfo};
-use craft_anything_ai::{AiHub, BackendConfig, BackendKind, Detected};
-use craft_anything_engine::evidence::{Confidence, Coverage, Environment, Evidence, EvidenceBuilder, Limitation, Location, Severity, Unknown};
-use craft_anything_engine::target::Target;
-use craft_anything_engine::workspace::{CheckResult, Claim, Manifest, Status, TargetRef, Workspace};
-use craft_anything_engine::{Engine, Mode, Session};
+use add_craft_ai::{AiHub, BackendConfig, BackendKind, Detected};
+use add_craft_engine::evidence::{Confidence, Coverage, Environment, Evidence, EvidenceBuilder, Limitation, Location, Severity, Unknown};
+use add_craft_engine::target::Target;
+use add_craft_engine::workspace::{CheckResult, Claim, Manifest, Status, TargetRef, Workspace};
+use add_craft_engine::{Engine, Mode, Session};
 use serde_json::json;
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -103,7 +103,7 @@ fn strings_evidence() -> Option<Evidence> {
 fn isolated_demo_dir(kind: &str) -> PathBuf {
     static N: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
     let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos());
-    std::env::temp_dir().join(format!("craft-anything-demo-{kind}-{}-{now}-{}", std::process::id(), N.fetch_add(1, std::sync::atomic::Ordering::Relaxed)))
+    std::env::temp_dir().join(format!("add-craft-demo-{kind}-{}-{now}-{}", std::process::id(), N.fetch_add(1, std::sync::atomic::Ordering::Relaxed)))
 }
 
 /// An engine with the sample program open and a few findings in the ledger.
@@ -114,7 +114,7 @@ pub fn engine(mode: Mode, first_run_done: bool) -> Arc<Engine> {
     session.settings.language = "en".into();
     session.settings.engines.only_configured = true;
     // Nothing here reads this computer's Cargo setup either.
-    session.cargo_env = Some(craft_anything_engine::outputs::CargoEnv::default());
+    session.cargo_env = Some(add_craft_engine::outputs::CargoEnv::default());
     session.add_target(sample_target());
     for e in [strings_evidence(), functions_evidence(), percent_evidence()].into_iter().flatten() {
         let _ = session.record(e);
@@ -134,7 +134,7 @@ pub fn app(engine: Arc<Engine>) -> CraftApp {
     // AI changes made in a demo or a test (adding, turning off, removing one) go to a folder of
     // its own, never the person's settings or system keychain.
     let store = isolated_demo_dir("app");
-    let keys = craft_anything_ai::KeyStore::file_only(store.join("keys.toml"));
+    let keys = add_craft_ai::KeyStore::file_only(store.join("keys.toml"));
     let hub = Arc::new(AiHub::with_stores(engine.clone(), store.join("config.toml"), keys));
     let mut app = CraftApp::new(engine, hub);
     app.persist = false;
@@ -226,11 +226,11 @@ pub fn detected() -> Vec<Detected> {
 
 /// A demo workspace with the given fields and no saved session.
 fn workspace(slug: &str, name: &str, request: &str, target: TargetRef, status: Status, age_min: u64) -> Workspace {
-    let at = craft_anything_engine::inbox::now_ms().saturating_sub(age_min * 60_000);
+    let at = add_craft_engine::inbox::now_ms().saturating_sub(age_min * 60_000);
     Workspace {
-        root: PathBuf::from(format!("/demo/Craft Anything/{slug}")),
+        root: PathBuf::from(format!("/demo/ADD Craft/{slug}")),
         manifest: Manifest {
-            version: craft_anything_engine::workspace::MANIFEST_VERSION,
+            version: add_craft_engine::workspace::MANIFEST_VERSION,
             name: name.into(),
             request: request.into(),
             target,
@@ -247,7 +247,7 @@ fn workspace(slug: &str, name: &str, request: &str, target: TargetRef, status: S
             capture_deep: None,
             allowed_actions: Vec::new(),
             last_reply: String::new(),
-            asset_budget_usd: craft_anything_engine::workspace::ASSET_BUDGET_USD,
+            asset_budget_usd: add_craft_engine::workspace::ASSET_BUDGET_USD,
             generate_assets: false,
             app_in_root: false,
             start_files: Vec::new(),
@@ -283,10 +283,10 @@ pub fn fill_projects(app: &mut CraftApp) {
 /// A project mid-build: steps, the agent's words, collapsed tool work, a question and a check.
 pub fn fill_project(app: &mut CraftApp) {
     use crate::state::{FeedItem, UserItem};
-    use craft_anything_ai::rebuild::Step;
-    use craft_anything_engine::inbox::{Request, RequestKind};
+    use add_craft_ai::rebuild::Step;
+    use add_craft_engine::inbox::{Request, RequestKind};
     let mut ws = workspace("example-com", "example.com", "Recreate this website", TargetRef::Website { url: "https://example.com".into() }, Status::Ready, 2);
-    let page = |name: &str, dir: &str, similarity| craft_anything_engine::workspace::PageLikeness { name: name.into(), dir: dir.into(), similarity };
+    let page = |name: &str, dir: &str, similarity| add_craft_engine::workspace::PageLikeness { name: name.into(), dir: dir.into(), similarity };
     let check = CheckResult {
         similarity: Some(93.4),
         at_ms: 0,
@@ -338,7 +338,7 @@ pub fn fill_project(app: &mut CraftApp) {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use craft_anything_engine::Settings;
+    use add_craft_engine::Settings;
 
     /// Guards that `demo::engine` builds an isolated temp-folder session with
     /// `engines.only_configured`, distinct directories per call, and preserved caller settings.
@@ -371,7 +371,7 @@ mod tests {
         assert!(first_session.settings.ghidra_launcher().is_none(), "isolated empty store finds no host Ghidra");
 
         // An explicit Ghidra stand-in inside the isolated store is found even with only_configured.
-        let support = first_session.settings.engine_store_dir().join(craft_anything_engines::ghidra::get::ID).join("standin").join("support");
+        let support = first_session.settings.engine_store_dir().join(add_craft_engines::ghidra::get::ID).join("standin").join("support");
         let launcher = if cfg!(windows) { "analyzeHeadless.bat" } else { "analyzeHeadless" };
         std::fs::create_dir_all(&support).unwrap();
         std::fs::write(support.join(launcher), b"").unwrap();

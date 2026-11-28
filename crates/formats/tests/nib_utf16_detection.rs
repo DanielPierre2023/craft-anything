@@ -1,5 +1,5 @@
-use craft_anything_formats::{nib, plist};
-use craft_anything_testkit::apple::{self as fx, P, dict, s};
+use add_craft_formats::{nib, plist};
+use add_craft_testkit::apple::{self as fx, P, dict, s};
 
 fn archive() -> P {
     dict(vec![

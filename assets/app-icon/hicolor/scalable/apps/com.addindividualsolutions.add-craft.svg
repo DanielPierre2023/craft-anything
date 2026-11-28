@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>ADD Craft</title>
+  <rect width="512" height="512" rx="110" ry="110" fill="#0E4F5C"/>
+  <polygon points="118,404 198,404 256,230 226,150" fill="#FFFFFF"/>
+  <polygon points="394,404 314,404 256,230 286,150" fill="#FFFFFF"/>
+  <polygon points="226,150 256,98 286,150 256,230" fill="#FFFFFF"/>
+  <polygon points="196,300 316,300 304,336 208,336" fill="#FFFFFF"/>
+  <polygon points="256,52 284,80 256,108 228,80" fill="#F2A541"/>
+</svg>

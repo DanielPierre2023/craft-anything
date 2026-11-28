@@ -1,4 +1,4 @@
-# winit 0.30.13, patched for Craft Anything
+# winit 0.30.13, patched for ADD Craft
 
 This is a copy of `winit` 0.30.13 (Apache-2.0, see `LICENSE`) with one change, used through
 `[patch.crates-io]` in the workspace `Cargo.toml`.
@@ -20,7 +20,7 @@ old one, which changed the scaling back again. A window dragged towards a screen
 scaling stopped about half-way and couldn't cross. Moving it with Alt+Space → Move or with the arrow
 keys did the same.
 
-- Craft Anything issue #1814 (a laptop screen and an external one with different scaling).
+- ADD Craft issue #1814 (a laptop screen and an external one with different scaling).
 - Upstream: rust-windowing/winit#4041, fixed by #4341 (via #4119).
 
 ## Removing it

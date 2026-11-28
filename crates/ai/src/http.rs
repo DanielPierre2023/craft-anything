@@ -1,13 +1,13 @@
 //! HTTP plumbing: one ureq agent (rustls), JSON POST with streamed responses, and an SSE parser.
 
-use craft_anything_evidence::{ErrorCode, ToolError};
-use craft_anything_platform::retry;
+use add_craft_evidence::{ErrorCode, ToolError};
+use add_craft_platform::retry;
 use serde_json::Value;
 use std::io::{BufRead, BufReader, Read};
 use std::time::{Duration, Instant};
 
 /// Generic, non-identifying User-Agent.
-pub const USER_AGENT: &str = "CraftAnything-dev";
+pub const USER_AGENT: &str = "AddCraft-dev";
 
 /// An agent for model calls: generous body time (streams can run for many minutes), bounded
 /// connect and first-byte waits.

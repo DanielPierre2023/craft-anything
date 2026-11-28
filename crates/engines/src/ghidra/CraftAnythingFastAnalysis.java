@@ -1,12 +1,12 @@
-// Craft Anything: turn off Ghidra's slowest whole-program analysis passes before a target is
+// ADD Craft: turn off Ghidra's slowest whole-program analysis passes before a target is
 // analysed. Each runs the decompiler over every function in the program, which can take hours on
 // a big game; decompiling a chosen function later works that function out by itself.
-//@category CraftAnything
+//@category AddCraft
 
 import ghidra.app.script.GhidraScript;
 import java.util.Map;
 
-public class CraftAnythingFastAnalysis extends GhidraScript {
+public class AddCraftFastAnalysis extends GhidraScript {
     private static final String[] SLOW = {
         "Decompiler Switch Analysis",
         "Decompiler Parameter ID",
@@ -20,7 +20,7 @@ public class CraftAnythingFastAnalysis extends GhidraScript {
         for (String name : SLOW) {
             if (options.containsKey(name)) {
                 setAnalysisOption(currentProgram, name, "false");
-                println("Craft Anything: skipping " + name);
+                println("ADD Craft: skipping " + name);
             }
         }
     }

@@ -5,8 +5,8 @@ use crate::i18n::{tr, trf};
 use crate::state::FirstRunStep;
 use crate::theme::{self, Tokens};
 use crate::{CraftApp, icons, widgets};
-use craft_anything_ai::{BackendKind, Detected};
-use craft_anything_engine::Mode;
+use add_craft_ai::{BackendKind, Detected};
+use add_craft_engine::Mode;
 use egui::{Align2, RichText, Ui, Vec2};
 
 pub fn show(app: &mut CraftApp, ui: &mut Ui) {
@@ -27,7 +27,7 @@ pub fn show(app: &mut CraftApp, ui: &mut Ui) {
         });
         ui.add_space(theme::space::MD);
     });
-    // Where you are, the ArtCraft way: "02 / 04  AI", plus a progress hairline.
+    // Where you are, "02 / 04  AI", plus a progress hairline.
     let step = app.state.first_run.index();
     let y = full.bottom() - 34.0;
     let names = ["Welcome", "AI", "Purpose", "Ready"];
@@ -58,7 +58,7 @@ fn welcome(app: &mut CraftApp, ui: &mut Ui) {
     let t = Tokens::get(ui.ctx());
     ui.add(crate::app_icon(132.0));
     ui.add_space(theme::space::XL);
-    ui.label(theme::heading(tr("Craft Anything"), theme::TITLE));
+    ui.label(theme::heading(tr("ADD Craft"), theme::TITLE));
     ui.add_space(theme::space::SM);
     ui.label(RichText::new(tr("Find out how any software works, then craft your own.")).size(theme::LEAD).color(t.text_dim));
     ui.add_space(theme::space::XXL);
@@ -297,8 +297,8 @@ fn purpose(app: &mut CraftApp, ui: &mut Ui, width: f32) {
     }
 }
 
-fn purpose_icon(p: craft_anything_engine::project::Purpose) -> &'static str {
-    use craft_anything_engine::project::Purpose::*;
+fn purpose_icon(p: add_craft_engine::project::Purpose) -> &'static str {
+    use add_craft_engine::project::Purpose::*;
     match p {
         OwnOrAuthorized => "user",
         Education => "graduation-cap",

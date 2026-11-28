@@ -2,7 +2,7 @@
 //! (a key, billed per token) and a harness (a coding agent already installed). Without the split,
 //! eight more providers push the harnesses off the screen.
 
-use craft_anything_ai::Detected;
+use add_craft_ai::Detected;
 
 /// Which half of the detected list is showing.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -27,7 +27,7 @@ pub fn tab_of(d: &Detected) -> DetectTab {
 pub(crate) fn can_paste_key(d: &Detected) -> bool {
     d.needs_key
         || d.suggestion.kind.needs_key()
-        || d.suggestion.base_url.as_deref().is_some_and(|b| craft_anything_ai::openai::is_opencode_go(b) || craft_anything_ai::providers::of_base(b).is_some())
+        || d.suggestion.base_url.as_deref().is_some_and(|b| add_craft_ai::openai::is_opencode_go(b) || add_craft_ai::providers::of_base(b).is_some())
 }
 
 /// How many of each were found, for the tab labels.
@@ -74,7 +74,7 @@ pub fn buttons(ui: &mut egui::Ui, chosen: &mut Option<DetectTab>, detected: &[De
 #[cfg(test)]
 mod tests {
     use super::*;
-    use craft_anything_ai::{BackendConfig, BackendKind, Detected};
+    use add_craft_ai::{BackendConfig, BackendKind, Detected};
 
     fn detected(kind: BackendKind) -> Detected {
         let suggestion = BackendConfig { name: "X".into(), kind, model: "m".into(), base_url: None, ssh_host: None, enabled: true };
@@ -117,8 +117,8 @@ mod tests {
             assert!(can_paste_key(&with_url(kind, None, true)), "{kind:?} without env key must be pastable");
         }
         assert!(can_paste_key(&with_url(BackendKind::OpenaiCompatible, None, true)), "explicit needs_key stays pastable");
-        assert!(can_paste_key(&with_url(BackendKind::OpenaiCompatible, Some(craft_anything_ai::openai::OPENCODE_GO_BASE), false)));
-        for provider in craft_anything_ai::providers::PROVIDERS {
+        assert!(can_paste_key(&with_url(BackendKind::OpenaiCompatible, Some(add_craft_ai::openai::OPENCODE_GO_BASE), false)));
+        for provider in add_craft_ai::providers::PROVIDERS {
             assert!(can_paste_key(&with_url(provider.kind, Some(provider.base_url), false)), "hosted provider {} must be pastable", provider.name);
         }
         assert!(!can_paste_key(&with_url(BackendKind::OpenaiCompatible, Some("http://127.0.0.1:11434/v1"), false)));

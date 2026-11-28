@@ -1,6 +1,6 @@
-use craft_anything_formats::binary::{Arch, Binary};
-use craft_anything_formats::macho;
-use craft_anything_testkit::Buf;
+use add_craft_formats::binary::{Arch, Binary};
+use add_craft_formats::macho;
+use add_craft_testkit::Buf;
 
 fn state(flavor: u32, count: u32, bytes: usize, pc_offset: usize, pc: u64, wide: bool) -> Vec<u8> {
     let mut b = Buf::with_len(8 + bytes);
