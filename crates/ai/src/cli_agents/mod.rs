@@ -4155,7 +4155,7 @@ echo '{"type":"turn.completed","usage":{"input_tokens":1,"output_tokens":1}}'
             }
         }
         for builder in [false, true] {
-            let ours: Vec<&str> = agent_env(builder, None).iter().map(|(name, _)| *name).filter(|name| name.starts_with("CRAFT_")).collect();
+            let ours: Vec<&str> = agent_env(builder, None).iter().map(|(name, _)| *name).filter(|name| name.starts_with("ADD_CRAFT_")).collect();
             assert_eq!(ours, [add_craft_engine::AGENT_ENV]);
         }
     }

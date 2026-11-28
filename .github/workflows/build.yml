@@ -111,4 +111,4 @@ jobs:
         run: cargo build --locked -p add-craft-cli
 
       - name: Test
-        run: cargo test --locked --workspace --exclude add-craft-web
+        run: cargo test --locked --no-fail-fast --workspace --exclude add-craft-web
