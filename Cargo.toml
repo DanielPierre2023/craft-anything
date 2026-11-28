@@ -7,52 +7,52 @@ version = "0.6.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.97"
-repository = "https://github.com/storytold/craft-anything"
+repository = "https://github.com/DanielPierre2023/craft-anything"
 
 [workspace.dependencies]
-craft-evm = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-java-class = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-android-res = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-har = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-pcap = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-evm = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-java-class = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-android-res = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-har = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-pcap = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
 # internal
-craft-anything-evidence = { path = "crates/evidence" }
-craft-anything-formats = { path = "crates/formats" }
-craft-anything-disasm = { path = "crates/disasm" }
-craft-anything-js = { path = "crates/js" }
-craft-anything-analysis = { path = "crates/analysis" }
-craft-anything-platform = { path = "crates/platform" }
-craft-anything-engines = { path = "crates/engines" }
-craft-anything-engine = { path = "crates/engine" }
-craft-anything-ai = { path = "crates/ai" }
-craft-anything-mcp = { path = "crates/mcp" }
-craft-anything-setup = { path = "crates/setup" }
-craft-anything-ui-egui = { path = "crates/ui-egui" }
-craft-anything-testkit = { path = "crates/testkit" }
+add-craft-evidence = { path = "crates/evidence" }
+add-craft-formats = { path = "crates/formats" }
+add-craft-disasm = { path = "crates/disasm" }
+add-craft-js = { path = "crates/js" }
+add-craft-analysis = { path = "crates/analysis" }
+add-craft-platform = { path = "crates/platform" }
+add-craft-engines = { path = "crates/engines" }
+add-craft-engine = { path = "crates/engine" }
+add-craft-ai = { path = "crates/ai" }
+add-craft-mcp = { path = "crates/mcp" }
+add-craft-setup = { path = "crates/setup" }
+add-craft-ui-egui = { path = "crates/ui-egui" }
+add-craft-testkit = { path = "crates/testkit" }
 
 # external
 # Shared unwrapped standard Base64 encoding; decoding keeps format-specific validation.
-craft-mime = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-mime = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
 # Lenient ZIP inspection with all existing compression methods and serialized listings.
-craft-zip = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["lenient", "lenient-bzip2", "lenient-lzma", "lenient-zstd", "serde"] }
+craft-zip = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["lenient", "lenient-bzip2", "lenient-lzma", "lenient-zstd", "serde"] }
 # Shared bounded TAR/CPIO listing, including current compatibility fixes.
-craft-tar = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
+craft-tar = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
 # XML plist reader; prerequisite craft-libs #1633 (repin after merge).
-craft-elf = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
-craft-pe = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
-craft-macho = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
-craft-jsonc = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-sourcemap = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-wasm = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-plist = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-sniff = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-dex = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-pkcs7 = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-sqlite = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-jsonrpc = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-mcp-server = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-dds = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
-craft-update = { git = "https://github.com/storytold/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-elf = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
+craft-pe = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
+craft-macho = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72", features = ["serde"] }
+craft-jsonc = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-sourcemap = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-wasm = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-plist = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-sniff = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-dex = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-pkcs7 = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-sqlite = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-jsonrpc = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-mcp-server = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-dds = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
+craft-update = { git = "https://github.com/DanielPierre2023/craft-libs", rev = "cdee9b8ab61832314609563d8a5b6fc19b555b72" }
 thiserror = "2"
 serde = { version = "1", features = ["derive", "rc"] }
 serde_json = "1"
@@ -116,7 +116,7 @@ debug = "line-tables-only"
 lto = "thin"
 codegen-units = 1
 
-# The browser build (apps/craft-anything-web, `trunk build --release`): small and fast to load.
+# The browser build (apps/add-craft-web, `trunk build --release`): small and fast to load.
 [profile.web-release]
 inherits = "release"
 opt-level = "s"
@@ -126,10 +126,10 @@ debug = false
 strip = true
 panic = "abort"
 
-# wgpu-hal with a Metal shader-language probe (Craft Anything #742; upstream wgpu #10687).
-# Remove this once the upstream wgpu release picks a Metal version the compiler accepts. See vendor/wgpu-hal/CRAFT_ANYTHING.md.
+# wgpu-hal with a Metal shader-language probe (ADD Craft #742; upstream wgpu #10687).
+# Remove this once the upstream wgpu release picks a Metal version the compiler accepts. See vendor/wgpu-hal/ADD_CRAFT.md.
 [patch.crates-io]
 wgpu-hal = { path = "vendor/wgpu-hal" }
-# winit with upstream's Windows 11 DPI-change fix (Craft Anything #1814; upstream winit #4041, #4341).
-# Remove once eframe uses a winit with it. See vendor/winit/CRAFT_ANYTHING.md.
+# winit with upstream's Windows 11 DPI-change fix (ADD Craft #1814; upstream winit #4041, #4341).
+# Remove once eframe uses a winit with it. See vendor/winit/ADD_CRAFT.md.
 winit = { path = "vendor/winit" }

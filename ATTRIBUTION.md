@@ -80,13 +80,10 @@ third-party files or assets are included.
 
 ## App icon (`assets/app-icon/`)
 
-The raven, the Crafting Apps' shared icon, made by the ArtCraft team; not open source, used on the
-brand terms below. See `assets/app-icon/LICENSE.txt`.
-
-## Brand (`docs/brand/`)
-
-The ArtCraft name, wordmark and logos are trademarks of the ArtCraft Team and are not covered by
-the open-source licence; see `docs/brand/LICENSE-brand.txt`.
+The ADD brand mark, made for ADD Craft by ADD Individual Solutions Ltd. Its letters are glyph
+outlines from Fraunces (© 2020 The Fraunces Project Authors, SIL Open Font License 1.1,
+github.com/undercasetype/Fraunces), converted to paths; no font file is bundled. See
+`assets/app-icon/README.md`.
 
 ## Optional build-time fonts
 

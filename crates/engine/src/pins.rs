@@ -23,10 +23,10 @@ use crate::inbox::now_ms;
 use crate::outputs::CargoEnv;
 use crate::versioned;
 use crate::workspace::{self, Workspace};
-use craft_anything_evidence::{ErrorCode, ToolError};
-use craft_anything_platform::serve::StaticServer;
-use craft_anything_platform::sync::Mutex;
-use craft_anything_platform::{Ended, Launch, Launched};
+use add_craft_evidence::{ErrorCode, ToolError};
+use add_craft_platform::serve::StaticServer;
+use add_craft_platform::sync::Mutex;
+use add_craft_platform::{Ended, Launch, Launched};
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
@@ -702,8 +702,8 @@ pub fn rename(ws: &Workspace, id: u32, name: &str) -> Result<Pin, ToolError> {
     let mut pin = get(ws, id)?;
     // Saving would drop the fields this build doesn't know (docs/file-formats.md).
     if pin.version > PIN_VERSION {
-        return Err(ToolError::unsupported("This pin was saved by a newer Craft Anything, so it isn't changed.")
-            .with_remediation("Update Craft Anything to rename it."));
+        return Err(ToolError::unsupported("This pin was saved by a newer ADD Craft, so it isn't changed.")
+            .with_remediation("Update ADD Craft to rename it."));
     }
     pin.name = name.to_string();
     save(ws, &pin)?;
@@ -834,7 +834,7 @@ impl Sites {
         if let Some(server) = map.get(&key(dir)) {
             return Ok((server.url(), true));
         }
-        let server = craft_anything_platform::serve::serve_dir(dir).map_err(|e| ToolError::io(dir.display(), e))?;
+        let server = add_craft_platform::serve::serve_dir(dir).map_err(|e| ToolError::io(dir.display(), e))?;
         let url = server.url();
         map.insert(key(dir), server);
         Ok((url, false))
@@ -1307,7 +1307,7 @@ mod tests {
 
         let pin = create(&ws, PinMode::Frozen, None, None, &mut |_, _| true).unwrap();
         let served = std::fs::canonicalize(pin.app_dir(&ws)).unwrap();
-        let serves = |path: &str| craft_anything_platform::serve::resolve(&served, path).map(|f| std::fs::read_to_string(f).unwrap());
+        let serves = |path: &str| add_craft_platform::serve::resolve(&served, path).map(|f| std::fs::read_to_string(f).unwrap());
         assert_eq!(serves("/img/logo.png").as_deref(), Some("logo"), "a linked file");
         assert_eq!(serves("/assets/app.js").as_deref(), Some("go()"), "a linked folder");
         assert!(!served.join("private.txt").exists(), "a link out of the site isn't copied");
@@ -1348,7 +1348,7 @@ mod tests {
 
         let pin = create(&ws, PinMode::Frozen, None, None, &mut |_, _| true).unwrap();
         let served = std::fs::canonicalize(pin.app_dir(&ws)).unwrap();
-        let file = |path: &str| craft_anything_platform::serve::resolve(&served, path).unwrap();
+        let file = |path: &str| add_craft_platform::serve::resolve(&served, path).unwrap();
         assert_eq!(file("/main"), served.join("build/app.js"), "served as the .js file it leads to");
         assert_eq!(file("/assets/latest"), served.join("build/app.js"), "from inside a linked folder too");
         assert_eq!(std::fs::read_to_string(file("/main")).unwrap(), "go()");

@@ -1,10 +1,10 @@
 //! Render the real Settings modal in both modes. Locale changes stay in one test (the catalog is global).
 //! Optional evidence: CRAFT_SETTINGS_SHOTS=target/settings-after cargo test -p
-//! craft-anything-ui-egui --test responsive_settings -- --nocapture
+//! add-craft-ui-egui --test responsive_settings -- --nocapture
 
-use craft_anything_engine::Mode;
-use craft_anything_ui_egui::state::SettingsTab;
-use craft_anything_ui_egui::{CraftApp, demo, i18n, settings_ui, theme};
+use add_craft_engine::Mode;
+use add_craft_ui_egui::state::SettingsTab;
+use add_craft_ui_egui::{CraftApp, demo, i18n, settings_ui, theme};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
 
@@ -15,7 +15,7 @@ const TABS: [(SettingsTab, &str, &str); 7] = [
     (SettingsTab::Builds, "Builds", "Good enough"),
     (SettingsTab::Plugins, "Plugins", "No plugins yet."),
     (SettingsTab::Safety, "Safety", "Ask before running anything"),
-    (SettingsTab::About, "About", "Craft Anything"),
+    (SettingsTab::About, "About", "ADD Craft"),
 ];
 
 fn harness(mode: Mode, size: egui::Vec2, zoom: f32, lang: &str) -> Harness<'static, CraftApp> {
@@ -345,7 +345,7 @@ fn translated_key_rows_fit(mode: Mode, failures: &mut Vec<String>) {
                     ui.set_width(width);
                     let bounds = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(width, 480.0));
                     ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("key-row-bounds"), bounds));
-                    craft_anything_ui_egui::engine_ui::assets_settings(app, ui);
+                    add_craft_ui_egui::engine_ui::assets_settings(app, ui);
                 },
                 app,
             );
@@ -572,7 +572,7 @@ fn navigation_and_editing(mode: Mode) {
     let dir = tempfile::tempdir().unwrap();
     let config = dir.path().join("config.toml");
     h.state().settings.save_to(&config).unwrap();
-    assert_eq!(craft_anything_engine::Settings::load_from(&config).theme, "studio-light");
+    assert_eq!(add_craft_engine::Settings::load_from(&config).theme, "studio-light");
     assert_eq!(h.get_by_label("Close").rect(), close, "content scrolling leaves Close in place");
     screenshot(&mut h, "en-small-2x-scrolled-theme");
     h.get_by_label("General").focus();
@@ -664,9 +664,9 @@ fn configured_model_choices_fit(mode: Mode, failures: &mut Vec<String>) {
     h.state()
         .hub
         .add_backend(
-            craft_anything_ai::BackendConfig {
+            add_craft_ai::BackendConfig {
                 name: "Box".into(),
-                kind: craft_anything_ai::BackendKind::OpenaiCompatible,
+                kind: add_craft_ai::BackendKind::OpenaiCompatible,
                 model: long.clone(),
                 base_url: Some("http://127.0.0.1:11434/v1".into()),
                 ssh_host: None,
