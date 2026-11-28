@@ -158,11 +158,14 @@ fn builder_replacement_notices(dir: &Path) {
         let settings = Settings { mode: Mode::Beginner, first_run_done: true, language: code.into(), ..Default::default() };
         let mut h = harness(settings, &dir);
         let turkish = i18n::language() == "tr";
+        let romanian = i18n::language() == "ro";
         let notice = |saved: &str, used: &str| {
             if turkish {
                 format!(
                     "Bu proje için seçilen yapay zekâ ({saved}) devre dışı bırakılmış veya artık yapılandırılmamış. Projeyi bunun yerine {used} oluşturacak."
                 )
+            } else if romanian {
+                format!("AI aleasă pentru acest proiect ({saved}) este dezactivată sau nu mai este configurată. Construiește {used} în schimb.")
             } else {
                 add_craft_ai::rebuild::replaced_builder_notice(saved, used)
             }
