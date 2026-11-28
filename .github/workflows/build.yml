@@ -19,7 +19,7 @@ env:
   CARGO_TERM_COLOR: always
   RUST_TOOLCHAIN: "1.97"
   # Fallback fonts for CJK, Arabic, Thai, Hebrew, Devanagari… (Apache-2.0/OFL), pinned like upstream.
-  CRAFT_FONTS_REPO: storytold/craft-fonts
+  CRAFT_FONTS_REPO: DanielPierre2023/craft-fonts
   CRAFT_FONTS_REF: b076417b5880bd4154bd22f00695b1d28c6bea83
 
 jobs:
