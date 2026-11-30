@@ -200,7 +200,6 @@ Build with {name} instead	Construiți cu {name} în schimb
 Build without it	Construiți fără el
 Builder's questions:	Întrebările constructorului:
 Building	Se construiește
-Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window), or an AI with an API key. ADD Craft never sees your account.	Construirea are nevoie de un agent de programare pe acest calculator (Claude Code, Codex sau Gemini CLI: instalați unul și autentificați-vă o dată în fereastra lui) sau de o AI cu cheie API. ADD Craft nu vă vede niciodată contul.
 Building needs a coding agent such as Claude Code, or an AI with an API key.	Construirea are nevoie de un agent de programare precum Claude Code sau de o AI cu cheie API.
 Builds	Construiri
 Builds and answers may use it again.	Construirile și răspunsurile îl pot folosi din nou.
@@ -742,9 +741,7 @@ Not compared yet: {what}	Încă necomparat: {what}
 Not installed	Neinstalat
 Not now	Nu acum
 Nothing allowed yet.	Încă nu este permis nimic.
-Nothing can build yet: install Claude Code (and sign in to it once), or add an AI with an API key below.	Încă nu se poate construi nimic: instalați Claude Code (și autentificați-vă o dată) sau adăugați mai jos o AI cu cheie API.
 Nothing found	Nu s-a găsit nimic
-Nothing found yet. We look for API keys, local model servers (Ollama, LM Studio) and agent apps you already have. One on another port or computer can be added by its address below.	Încă nu s-a găsit nimic. Căutăm chei API, servere de modele locale (Ollama, LM Studio) și aplicații de agenți pe care le aveți deja. Unul aflat pe alt port sau alt calculator poate fi adăugat mai jos după adresă.
 Nothing inside it is read.	Nu se citește nimic din interiorul lui.
 Nothing inside it is read; ADD Craft works from what you can see. Your version gets its own art.	Nu se citește nimic din interiorul lui; ADD Craft lucrează cu ce puteți vedea. Versiunea dvs. primește propria grafică.
 Nothing inside the original is read: not its code, files or page source. ADD Craft works from what you can see: pictures, the page as a visitor sees it, and watching it run.	Nu se citește nimic din interiorul originalului: nici codul, nici fișierele, nici sursa paginii. ADD Craft lucrează cu ce puteți vedea: imagini, pagina așa cum o vede un vizitator și observarea rulării.
@@ -757,7 +754,7 @@ Nothing open yet	Încă nimic deschis
 Nothing selected	Nimic selectat
 Nothing to show	Nimic de afișat
 Nothing uses it until it's on again; it keeps its key.	Nimic nu îl folosește până nu este activat din nou; își păstrează cheia.
-Nothing — start fresh	Nimic — începeți de la zero
+Start fresh	Începeți de la zero
 Now	Acum
 Now: {what} ({time})	Acum: {what} ({time})
 Objective-C classes	Clase Objective-C
@@ -1036,7 +1033,6 @@ Show the folder	Afișați dosarul
 Show the ones that are met	Afișați-le pe cele îndeplinite
 Show the sidebar	Afișați bara laterală
 Show the welcome again	Afișați din nou ecranul de bun venit
-Showing	Se afișează
 Sign in and add the Unity Editor	Autentificați-vă și adăugați Unity Editor
 Sign in and install Unreal Engine	Autentificați-vă și instalați Unreal Engine
 Simple	Simplu
@@ -1295,7 +1291,6 @@ Write the brief	Scrieți rezumatul
 Write the handoff	Scrieți predarea
 Wrote {what} to {}	S-a scris {what} în {}
 You answered: {a}	Ați răspuns: {a}
-You can add a Claude, ChatGPT or OpenRouter key, a local model (Ollama, LM Studio) or an agent you already use, later in Settings → AI.	Puteți adăuga mai târziu, în Setări → AI, o cheie Claude, ChatGPT sau OpenRouter, un model local (Ollama, LM Studio) sau un agent pe care îl folosiți deja.
 You chose:	Ați ales:
 You're all set	Totul este pregătit
 Your app is ready	Aplicația dvs. este gata
@@ -1413,7 +1408,7 @@ your files there are the app, edited in place	fișierele dvs. de acolo sunt apli
 {}: {state}	{}: {state}
 {}h {:02}m	{}h {:02}m
 {}m {:02}s	{}m {:02}s
-— use the filter to find the rest.	— folosiți filtrul pentru a găsi restul.
+Showing {n}. Use the filter to find the rest.	Se afișează {n}. Folosiți filtrul pentru a găsi restul.
 … {n} more	… încă {n}
 … {n} older	… încă {n} mai vechi
 … {} more	… încă {}
@@ -1421,7 +1416,6 @@ your files there are the app, edited in place	fișierele dvs. de acolo sunt apli
 ← Back	← Înapoi
 ↑↓ to move · Enter to run · Esc to close	↑↓ pentru deplasare · Enter pentru rulare · Esc pentru închidere
 Providers	Furnizori
-Harnesses	Agenți
 Nothing of this kind was found.	Nu s-a găsit nimic de acest tip.
 Another model	Alt model
 Fold a project's plan	Restrângeți planul unui proiect
@@ -1493,6 +1487,48 @@ Updated to {version}.	Actualizat la {version}.
 Use Releases or your package manager to update this installation.	Folosiți Lansări sau managerul de pachete pentru a actualiza această instalare.
 You're up to date.	Aveți cea mai nouă versiune.
 {version} is available.	{version} este disponibilă.
+Custom endpoint	Endpoint personalizat
+Custom LLM endpoint	Endpoint LLM personalizat
+Any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	Orice motor care folosește API-ul OpenAI, de ex. llama.cpp, sau un serviciu găzduit, cu cheia lui.
+Service	Serviciu
+Name	Nume
+Address	Adresă
+e.g. Home server	de ex. Server de acasă
+e.g. http://192.168.1.20:8080/v1	de ex. http://192.168.1.20:8080/v1
+if it needs one	dacă are nevoie de una
+model name	numele modelului
+Custom model	Model personalizat
+Custom model or alias…	Model personalizat sau alias…
+Looking for models…	Se caută modele…
+{n} models found	{n} modele găsite
+1 model found	1 model găsit
+It lists no models yet.	Nu listează încă niciun model.
+Testing… a model that isn't loaded yet can take a minute	Se testează… un model care nu este încă încărcat poate dura un minut
+Answered in {seconds} s	A răspuns în {seconds} s
+Answered in {seconds} s: {reply}	A răspuns în {seconds} s: {reply}
+Installed: {reply}	Instalat: {reply}
+Test	Testați
+Testing…	Se testează…
+Test an AI	Testați o AI
+Anthropic API	API Anthropic
+OpenAI API	API OpenAI
+OpenRouter	OpenRouter
+Gemini API	API Gemini
+Coding agent	Agent de programare
+You can add a Claude, ChatGPT or OpenRouter key, a local model (llama.cpp, LM Studio) or an agent you already use, later in Settings → AI. A server by its address goes on the Custom endpoint tab.	Puteți adăuga mai târziu, în Setări → AI, o cheie Claude, ChatGPT sau OpenRouter, un model local (llama.cpp, LM Studio) sau un agent pe care îl folosiți deja. Un server adăugat după adresă se configurează în fila Endpoint personalizat.
+Checkpoint	Checkpoint
+Workflow	Flux de lucru
+ComfyUI address	Adresa ComfyUI
+ComfyUI workflow	Flux de lucru ComfyUI
+e.g. http://192.168.1.20:8188	de ex. http://192.168.1.20:8188
+API-format workflow JSON, optional	Flux de lucru JSON în format API, opțional
+on your server	pe serverul dumneavoastră
+No key needed; pictures are made on your server.	Nu este nevoie de cheie; imaginile sunt create pe serverul dumneavoastră.
+Test ComfyUI	Testați ComfyUI
+Looking for checkpoints…	Se caută checkpointuri…
+{n} checkpoints found	{n} checkpointuri găsite
+1 checkpoint found	1 checkpoint găsit
+Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.	Necesită o adresă ComfyUI și un checkpoint în Setări → Construiri. Până atunci, jocul este construit fără ele.
 Forget a website sign-in	Uitați autentificarea pe un site
 Sign in to a website	Autentificați-vă pe un site
 Some shared files could not be hard-linked and were copied instead ({size}).	Unele fișiere partajate nu au putut fi legate fizic și au fost copiate ({size}).
