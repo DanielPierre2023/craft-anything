@@ -2380,12 +2380,20 @@ pub fn bounded_zoom(zoom: f32) -> f32 {
 
 /// The 256 px app icon.
 pub static APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/com.addindividualsolutions.add-craft.png");
-/// The app icon's master SVG, drawn at the exact pixel size wherever the app shows its icon.
+/// The app icon's master SVG (the ADD mark labelled CRAFT), drawn at the exact pixel size wherever
+/// the app shows its icon from 32 points up.
 pub static APP_ICON_SVG: &[u8] = include_bytes!("../../../assets/app-icon/add-craft.svg");
+/// The plain ADD mark without the label, for small sizes where the label can't be read.
+pub static APP_ICON_SMALL_SVG: &[u8] = include_bytes!("../../../assets/app-icon/add-craft-small.svg");
 
-/// The app icon at `size` points.
+/// The app icon at `size` points: the labelled mark from 32 points up, the plain mark below.
 pub fn app_icon(size: f32) -> egui::Image<'static> {
-    egui::Image::from_bytes("bytes://app-icon.svg", APP_ICON_SVG).fit_to_exact_size(egui::Vec2::splat(size))
+    let image = if size >= 32.0 {
+        egui::Image::from_bytes("bytes://app-icon.svg", APP_ICON_SVG)
+    } else {
+        egui::Image::from_bytes("bytes://app-icon-small.svg", APP_ICON_SMALL_SVG)
+    };
+    image.fit_to_exact_size(egui::Vec2::splat(size))
 }
 
 /// Run an action; a panic is logged and swallowed so one bad action never takes the app down.
