@@ -1320,7 +1320,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-ai",
  "add-craft-engine",
@@ -1337,7 +1337,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-ai"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "base64 0.22.1",
  "add-craft-engine",
@@ -1362,7 +1362,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-analysis"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-disasm",
  "add-craft-evidence",
@@ -1375,7 +1375,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-cli"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "clap",
  "add-craft-ai",
@@ -1395,7 +1395,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-disasm"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-formats",
  "add-craft-testkit",
@@ -1410,7 +1410,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-engine"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "base64 0.22.1",
  "bitflags 2.13.2",
@@ -1442,7 +1442,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-engines"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "base64 0.22.1",
  "add-craft-evidence",
@@ -1467,7 +1467,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-evidence"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "hex",
  "serde",
@@ -1478,7 +1478,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-formats"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "bzip2-rs",
  "craft-android-res",
@@ -1522,7 +1522,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-js"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-formats",
  "add-craft-testkit",
@@ -1543,7 +1543,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-mcp"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-engine",
  "add-craft-evidence",
@@ -1558,7 +1558,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-platform"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-evidence",
  "hex",
@@ -1581,7 +1581,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-setup"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-engine",
  "add-craft-engines",
@@ -1600,7 +1600,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-testkit"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "miniz_oxide 0.8.9",
  "p256 0.13.2",
@@ -1613,7 +1613,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-ui-egui"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "arboard",
  "add-craft-ai",
@@ -1639,7 +1639,7 @@ dependencies = [
 
 [[package]]
 name = "add-craft-web"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-analysis",
  "add-craft-evidence",
@@ -9340,7 +9340,7 @@ checksum = "ec7a2a501ed189703dba8b08142f057e887dfc4b2cc4db2d343ac6376ba3e0b9"
 
 [[package]]
 name = "xtask"
-version = "0.6.1"
+version = "0.6.2"
 dependencies = [
  "add-craft-engine",
  "proc-macro2",
