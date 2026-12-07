@@ -191,10 +191,8 @@ fn main() {
             },
             |harness| {
                 use egui_kittest::kittest::Queryable as _;
-                let current = add_craft_ui_egui::i18n::LANGUAGES
-                    .iter()
-                    .find(|lang| lang.code == add_craft_ui_egui::i18n::language())
-                    .map_or("English", |lang| lang.name);
+                let current =
+                    add_craft_ui_egui::i18n::LANGUAGES.iter().find(|lang| lang.code == add_craft_ui_egui::i18n::language()).map_or("English", |lang| lang.name);
                 harness.get_by_value(current).click();
                 harness.step();
                 // The list fades in on the clock.
