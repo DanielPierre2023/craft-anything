@@ -118,6 +118,343 @@ dependencies = [
 ]
 
 [[package]]
+name = "add-craft"
+version = "0.7.0"
+dependencies = [
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-platform",
+ "add-craft-setup",
+ "add-craft-ui-egui",
+ "craft-nightly",
+ "eframe",
+ "log",
+ "rfd",
+ "tempfile",
+ "winresource",
+]
+
+[[package]]
+name = "add-craft-ai"
+version = "0.7.0"
+dependencies = [
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
+ "add-craft-testkit",
+ "base64 0.22.1",
+ "dirs",
+ "icu_locale_core",
+ "keyring",
+ "log",
+ "regex",
+ "schemars",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "toml 0.9.12+spec-1.1.0",
+ "ureq",
+ "yaml-rust2",
+]
+
+[[package]]
+name = "add-craft-analysis"
+version = "0.7.0"
+dependencies = [
+ "add-craft-disasm",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-js",
+ "add-craft-testkit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "add-craft-cli"
+version = "0.7.0"
+dependencies = [
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-mcp",
+ "add-craft-platform",
+ "add-craft-setup",
+ "clap",
+ "ctrlc",
+ "log",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "winresource",
+]
+
+[[package]]
+name = "add-craft-disasm"
+version = "0.7.0"
+dependencies = [
+ "add-craft-formats",
+ "add-craft-testkit",
+ "iced-x86",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "wasmparser 0.261.0",
+ "yaxpeax-arch",
+ "yaxpeax-arm",
+]
+
+[[package]]
+name = "add-craft-engine"
+version = "0.7.0"
+dependencies = [
+ "add-craft-analysis",
+ "add-craft-disasm",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-js",
+ "add-craft-platform",
+ "add-craft-testkit",
+ "base64 0.22.1",
+ "bitflags 2.13.2",
+ "craft-sniff",
+ "dirs",
+ "hex",
+ "image",
+ "log",
+ "png 0.17.16",
+ "regex",
+ "schemars",
+ "serde",
+ "serde_json",
+ "serde_path_to_error",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.21",
+ "toml 0.9.12+spec-1.1.0",
+]
+
+[[package]]
+name = "add-craft-engines"
+version = "0.7.0"
+dependencies = [
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
+ "add-craft-testkit",
+ "base64 0.22.1",
+ "hex",
+ "log",
+ "rcgen",
+ "rustls",
+ "serde",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.21",
+ "toml 0.9.12+spec-1.1.0",
+ "ureq",
+ "wasmtime",
+ "winreg 0.55.0",
+]
+
+[[package]]
+name = "add-craft-evidence"
+version = "0.7.0"
+dependencies = [
+ "hex",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "add-craft-formats"
+version = "0.7.0"
+dependencies = [
+ "add-craft-testkit",
+ "bzip2-rs",
+ "craft-android-res",
+ "craft-dds",
+ "craft-dex",
+ "craft-elf",
+ "craft-evm",
+ "craft-har",
+ "craft-java-class",
+ "craft-jsonc",
+ "craft-macho",
+ "craft-mime",
+ "craft-pcap",
+ "craft-pe",
+ "craft-pkcs7",
+ "craft-plist",
+ "craft-sourcemap",
+ "craft-sqlite",
+ "craft-tar",
+ "craft-wasm",
+ "craft-zip",
+ "lzma-rs",
+ "miniz_oxide 0.8.9",
+ "object 0.36.7",
+ "p256 0.13.2",
+ "p384 0.13.1",
+ "rsa 0.9.10",
+ "rustc-demangle",
+ "ruzstd",
+ "semver",
+ "serde",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "texture2ddecoder",
+ "thiserror 2.0.21",
+ "wasmparser 0.261.0",
+ "wasmprinter 0.261.0",
+]
+
+[[package]]
+name = "add-craft-js"
+version = "0.7.0"
+dependencies = [
+ "add-craft-formats",
+ "add-craft-testkit",
+ "hex",
+ "oxc_allocator",
+ "oxc_ast",
+ "oxc_ast_visit",
+ "oxc_codegen",
+ "oxc_parser",
+ "oxc_semantic",
+ "oxc_span",
+ "oxc_syntax",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "add-craft-mcp"
+version = "0.7.0"
+dependencies = [
+ "add-craft-engine",
+ "add-craft-evidence",
+ "add-craft-platform",
+ "craft-jsonrpc",
+ "craft-mcp-server",
+ "log",
+ "serde",
+ "serde_json",
+ "tempfile",
+]
+
+[[package]]
+name = "add-craft-platform"
+version = "0.7.0"
+dependencies = [
+ "add-craft-evidence",
+ "base64 0.22.1",
+ "hex",
+ "log",
+ "nix 0.31.3",
+ "objc2-app-kit 0.3.2",
+ "objc2-core-graphics",
+ "portable-pty",
+ "process-wrap",
+ "reflink-copy",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "vt100",
+ "windows",
+ "x11rb",
+ "xcap",
+]
+
+[[package]]
+name = "add-craft-setup"
+version = "0.7.0"
+dependencies = [
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "add-craft-platform",
+ "log",
+ "schemars",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "toml 0.9.12+spec-1.1.0",
+ "toml_edit",
+ "yaml-rust2",
+]
+
+[[package]]
+name = "add-craft-testkit"
+version = "0.7.0"
+dependencies = [
+ "miniz_oxide 0.8.9",
+ "p256 0.13.2",
+ "rand 0.8.8",
+ "rsa 0.9.10",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+]
+
+[[package]]
+name = "add-craft-ui-egui"
+version = "0.7.0"
+dependencies = [
+ "add-craft-ai",
+ "add-craft-engine",
+ "add-craft-engines",
+ "add-craft-platform",
+ "add-craft-setup",
+ "add-craft-testkit",
+ "arboard",
+ "craft-update",
+ "eframe",
+ "egui",
+ "egui_extras",
+ "egui_kittest",
+ "log",
+ "muda",
+ "pollster 0.4.0",
+ "rfd",
+ "serde",
+ "serde_json",
+ "sys-locale",
+ "tempfile",
+]
+
+[[package]]
+name = "add-craft-web"
+version = "0.7.0"
+dependencies = [
+ "add-craft-analysis",
+ "add-craft-evidence",
+ "add-craft-formats",
+ "eframe",
+ "egui",
+ "log",
+ "rfd",
+ "serde_json",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
 name = "addr2line"
 version = "0.26.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1316,342 +1653,6 @@ source = "git+https://github.com/DanielPierre2023/craft-libs?rev=cdee9b8ab618323
 dependencies = [
  "serde",
  "thiserror 2.0.21",
-]
-
-[[package]]
-name = "add-craft"
-version = "0.6.2"
-dependencies = [
- "add-craft-ai",
- "add-craft-engine",
- "add-craft-platform",
- "add-craft-setup",
- "add-craft-ui-egui",
- "craft-nightly",
- "eframe",
- "log",
- "rfd",
- "tempfile",
- "winresource",
-]
-
-[[package]]
-name = "add-craft-ai"
-version = "0.6.2"
-dependencies = [
- "base64 0.22.1",
- "add-craft-engine",
- "add-craft-engines",
- "add-craft-evidence",
- "add-craft-formats",
- "add-craft-platform",
- "add-craft-testkit",
- "dirs",
- "icu_locale_core",
- "keyring",
- "log",
- "regex",
- "schemars",
- "serde",
- "serde_json",
- "tempfile",
- "toml 0.9.12+spec-1.1.0",
- "ureq",
- "yaml-rust2",
-]
-
-[[package]]
-name = "add-craft-analysis"
-version = "0.6.2"
-dependencies = [
- "add-craft-disasm",
- "add-craft-evidence",
- "add-craft-formats",
- "add-craft-js",
- "add-craft-testkit",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "add-craft-cli"
-version = "0.6.2"
-dependencies = [
- "clap",
- "add-craft-ai",
- "add-craft-engine",
- "add-craft-engines",
- "add-craft-evidence",
- "add-craft-mcp",
- "add-craft-platform",
- "add-craft-setup",
- "ctrlc",
- "log",
- "serde",
- "serde_json",
- "tempfile",
- "winresource",
-]
-
-[[package]]
-name = "add-craft-disasm"
-version = "0.6.2"
-dependencies = [
- "add-craft-formats",
- "add-craft-testkit",
- "iced-x86",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "wasmparser 0.261.0",
- "yaxpeax-arch",
- "yaxpeax-arm",
-]
-
-[[package]]
-name = "add-craft-engine"
-version = "0.6.2"
-dependencies = [
- "base64 0.22.1",
- "bitflags 2.13.2",
- "add-craft-analysis",
- "add-craft-disasm",
- "add-craft-engines",
- "add-craft-evidence",
- "add-craft-formats",
- "add-craft-js",
- "add-craft-platform",
- "add-craft-testkit",
- "craft-sniff",
- "dirs",
- "hex",
- "image",
- "log",
- "png 0.17.16",
- "regex",
- "schemars",
- "serde",
- "serde_json",
- "serde_path_to_error",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.21",
- "toml 0.9.12+spec-1.1.0",
-]
-
-[[package]]
-name = "add-craft-engines"
-version = "0.6.2"
-dependencies = [
- "base64 0.22.1",
- "add-craft-evidence",
- "add-craft-formats",
- "add-craft-platform",
- "add-craft-testkit",
- "hex",
- "log",
- "rcgen",
- "rustls",
- "serde",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.21",
- "toml 0.9.12+spec-1.1.0",
- "ureq",
- "wasmtime",
- "winreg 0.55.0",
-]
-
-[[package]]
-name = "add-craft-evidence"
-version = "0.6.2"
-dependencies = [
- "hex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "add-craft-formats"
-version = "0.6.2"
-dependencies = [
- "bzip2-rs",
- "craft-android-res",
- "add-craft-testkit",
- "craft-dds",
- "craft-dex",
- "craft-elf",
- "craft-evm",
- "craft-har",
- "craft-java-class",
- "craft-jsonc",
- "craft-macho",
- "craft-mime",
- "craft-pcap",
- "craft-pe",
- "craft-pkcs7",
- "craft-plist",
- "craft-sourcemap",
- "craft-sqlite",
- "craft-tar",
- "craft-wasm",
- "craft-zip",
- "lzma-rs",
- "miniz_oxide 0.8.9",
- "object 0.36.7",
- "p256 0.13.2",
- "p384 0.13.1",
- "rsa 0.9.10",
- "rustc-demangle",
- "ruzstd",
- "semver",
- "serde",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "texture2ddecoder",
- "thiserror 2.0.21",
- "wasmparser 0.261.0",
- "wasmprinter 0.261.0",
-]
-
-[[package]]
-name = "add-craft-js"
-version = "0.6.2"
-dependencies = [
- "add-craft-formats",
- "add-craft-testkit",
- "hex",
- "oxc_allocator",
- "oxc_ast",
- "oxc_ast_visit",
- "oxc_codegen",
- "oxc_parser",
- "oxc_semantic",
- "oxc_span",
- "oxc_syntax",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "add-craft-mcp"
-version = "0.6.2"
-dependencies = [
- "add-craft-engine",
- "add-craft-evidence",
- "add-craft-platform",
- "craft-jsonrpc",
- "craft-mcp-server",
- "log",
- "serde",
- "serde_json",
- "tempfile",
-]
-
-[[package]]
-name = "add-craft-platform"
-version = "0.6.2"
-dependencies = [
- "add-craft-evidence",
- "hex",
- "log",
- "nix 0.31.3",
- "objc2-app-kit 0.3.2",
- "objc2-core-graphics",
- "portable-pty",
- "process-wrap",
- "reflink-copy",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "vt100",
- "windows",
- "x11rb",
- "xcap",
-]
-
-[[package]]
-name = "add-craft-setup"
-version = "0.6.2"
-dependencies = [
- "add-craft-engine",
- "add-craft-engines",
- "add-craft-evidence",
- "add-craft-formats",
- "add-craft-platform",
- "log",
- "schemars",
- "serde",
- "serde_json",
- "tempfile",
- "toml 0.9.12+spec-1.1.0",
- "toml_edit",
- "yaml-rust2",
-]
-
-[[package]]
-name = "add-craft-testkit"
-version = "0.6.2"
-dependencies = [
- "miniz_oxide 0.8.9",
- "p256 0.13.2",
- "rand 0.8.8",
- "rsa 0.9.10",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
-]
-
-[[package]]
-name = "add-craft-ui-egui"
-version = "0.6.2"
-dependencies = [
- "arboard",
- "add-craft-ai",
- "add-craft-engine",
- "add-craft-engines",
- "add-craft-platform",
- "add-craft-setup",
- "add-craft-testkit",
- "craft-update",
- "eframe",
- "egui",
- "egui_extras",
- "egui_kittest",
- "log",
- "muda",
- "pollster 0.4.0",
- "rfd",
- "serde",
- "serde_json",
- "sys-locale",
- "tempfile",
-]
-
-[[package]]
-name = "add-craft-web"
-version = "0.6.2"
-dependencies = [
- "add-craft-analysis",
- "add-craft-evidence",
- "add-craft-formats",
- "eframe",
- "egui",
- "log",
- "rfd",
- "serde_json",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
 ]
 
 [[package]]
@@ -9340,7 +9341,7 @@ checksum = "ec7a2a501ed189703dba8b08142f057e887dfc4b2cc4db2d343ac6376ba3e0b9"
 
 [[package]]
 name = "xtask"
-version = "0.6.2"
+version = "0.7.0"
 dependencies = [
  "add-craft-engine",
  "proc-macro2",
