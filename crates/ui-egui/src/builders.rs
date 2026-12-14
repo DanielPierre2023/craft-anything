@@ -130,7 +130,12 @@ impl CraftApp {
     /// What builds when the person doesn't choose: the default from Settings → AI, else an agent
     /// app found on this computer.
     pub fn default_builder(&self) -> Option<String> {
-        add_craft_ai::default_builder(&self.backends, self.builder.as_deref()).or_else(|| self.found_agents().next()).map(|b| b.name.clone())
+        self.default_builder_config().map(|b| b.name.clone())
+    }
+
+    /// The settings of [`Self::default_builder`], for what depends on its kind (how it is billed).
+    pub(crate) fn default_builder_config(&self) -> Option<&BackendConfig> {
+        add_craft_ai::default_builder(&self.backends, self.builder.as_deref()).or_else(|| self.found_agents().next())
     }
 
     /// Something can build.
@@ -470,6 +475,8 @@ pub fn need_builder_modal(app: &mut CraftApp, ui: &mut Ui, start: bool, close: &
         if found.is_empty() {
             ui.label(RichText::new(tr("No coding agent was found on this computer yet.")).color(t.text_dim));
         }
+        // The dialog lists coding agents only.
+        crate::detect_tabs::left_out_line(ui, &app.detect_left_out, crate::detect_tabs::DetectTab::Harnesses);
         // Agents on other computers (from `~/.ssh/config`) are offered without checking them, so
         // they don't make the hints about this one any less true.
         let hints = if found.iter().all(|b| b.ssh_host.as_deref().is_some_and(|h| !h.trim().is_empty())) { &app.detect_hints[..] } else { &[] };
