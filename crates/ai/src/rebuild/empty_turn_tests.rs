@@ -34,6 +34,7 @@ fn stand_in(ws: &Workspace, body: &str) -> crate::cli_agents::CliConversation {
     let options = crate::BackendOptions { command: Some(program.display().to_string()), timeout_secs: Some(20), ..Default::default() };
     let mut spec = CliSpec::new(config, options, false, None);
     spec.project = Some(ws.root.clone());
+    spec.logs = Some(ws.root.join("logs"));
     spec.preamble = Some(String::new());
     crate::cli_agents::CliConversation::new(spec)
 }
@@ -78,7 +79,9 @@ fn builder_turn(ws: &mut Workspace, cli: &mut crate::cli_agents::CliConversation
 #[test]
 fn an_empty_builder_turn_is_sent_once_more_with_the_same_message() {
     let (_dir, mut ws) = project();
-    let mut cli = stand_in(&ws, &format!("if [ \"$n\" = 1 ]; then\n{}else\n{}fi", say(EMPTY), say(WORKED)));
+    // An agent may echo the message in its stream (Gemini CLI does); the log must not keep it.
+    let echo = r#"{"type":"echo","prompt":"Make the buttons blue"}"#;
+    let mut cli = stand_in(&ws, &format!("if [ \"$n\" = 1 ]; then\n{}{}else\n{}fi", say(echo), say(EMPTY), say(WORKED)));
     let (result, events) = builder_turn(&mut ws, &mut cli);
     assert_eq!(result.unwrap(), "Built it.");
     assert_eq!(attempts(&ws), 2);
@@ -86,6 +89,11 @@ fn an_empty_builder_turn_is_sent_once_more_with_the_same_message() {
     assert_eq!(said_again(&events), 1, "{events:?}");
     assert_eq!(events.iter().filter(|e| matches!(e, RunEvent::Agent(AgentEvent::TurnDone { .. }))).count(), 2);
     assert!(!cli.last_turn_empty());
+    // Why it answered with nothing is unknown: the empty turn's own result line is kept, and the
+    // turn that worked leaves no log.
+    let logs: Vec<String> = std::fs::read_dir(ws.root.join("logs")).unwrap().map(|e| std::fs::read_to_string(e.unwrap().path()).unwrap()).collect();
+    assert_eq!(logs.len(), 1, "{logs:?}");
+    assert!(logs[0].contains(EMPTY) && !logs[0].contains("buttons blue"), "{}", logs[0]);
 }
 
 /// Empty twice: exactly one retry, then the run's error says the message didn't reach the
@@ -171,8 +179,15 @@ fn a_paused_turn_is_never_sent_again() {
     let (tx, rx) = std::sync::mpsc::channel();
     worker.tx = tx;
     let stop = worker.stop.clone();
+    // Pause once the stand-in has started, not after a fixed delay: on a busy machine the turn's
+    // own setup took longer than the delay, so it was stopped before it was sent (no attempt).
+    // Wait for the whole attempt line: the shell creates the file before it writes the line.
+    let started = ws.root.join("attempts");
     let pause = std::thread::spawn(move || {
-        std::thread::sleep(Duration::from_millis(500));
+        let give_up = std::time::Instant::now() + Duration::from_secs(15);
+        while !std::fs::read_to_string(&started).is_ok_and(|s| s.ends_with('\n')) && std::time::Instant::now() < give_up {
+            std::thread::sleep(Duration::from_millis(20));
+        }
         stop.cancel();
     });
     let mut fingerprints = AppFingerprintCache::default();
