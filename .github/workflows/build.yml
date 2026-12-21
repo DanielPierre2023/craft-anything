@@ -90,8 +90,20 @@ jobs:
     name: Tests (Linux)
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      # UI tests panic on a glyph no installed font has (egui 0.37), so embed the pinned
+      # craft-fonts as upstream's test gate does (storytold/craft-anything#2871).
+      CRAFT_FONTS_DIR: ${{ github.workspace }}/craft-fonts
+      CRAFT_FONTS_REQUIRED: "1"
     steps:
       - uses: actions/checkout@v4
+
+      - name: Fetch craft-fonts
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.CRAFT_FONTS_REPO }}
+          ref: ${{ env.CRAFT_FONTS_REF }}
+          path: craft-fonts
 
       - name: System libraries
         run: |

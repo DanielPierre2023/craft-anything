@@ -229,7 +229,6 @@ only takes it off the list.
 > - **Released:** public releases with installers for Windows, macOS, Linux and FreeBSD are
 >   published on the [Releases page](https://github.com/DanielPierre2023/craft-anything/releases); they are
 >   still alpha.
-> - **Next:** the managed tier.
 >
 > [docs/STATUS.md](docs/STATUS.md) has the detail and how each part was checked,
 > [docs/tool-status.md](docs/tool-status.md) the tool-by-tool checklist, and
@@ -264,24 +263,41 @@ Installers and executables are code-signed. The portable zip keeps its settings 
 
 ### macOS
 
+Choose `aarch64` for Apple silicon or `x86_64` for Intel wherever the filename uses `<arch>`. The `universal` download runs on either Mac.
+
 | Build | File | Notes |
 |---|---|---|
-| App, universal (Apple silicon + Intel) | `add-craft-<ver>-macos-universal.dmg` | Signed and notarized |
-| Command-line tool, universal | `add-craft-cli-<ver>-macos-universal.zip` | Signed and notarized; see below if macOS blocks it |
+| App, Apple silicon or Intel | `add-craft-<ver>-macos-<arch>.dmg` | Signed and notarized |
+| Command-line tool, Apple silicon or Intel | `add-craft-cli-<ver>-macos-<arch>.zip` | Signed and notarized; needs an online check, so prefer the copy inside the app (below) |
 
 Versions after 0.2.0 include the command-line tool in the app, so builds don't need the separate
-zip. You only need it to use the command line without the app.
-
-A browser download of the zip can stop with "Apple could not verify add-craft-cli" (a lone
-program can't carry its notarization with it, so macOS has to look it up online). A download from
-the terminal isn't checked this way, so use this instead:
+zip. To use the command line, link to the copy inside the app. It is covered by the app's own
+notarization, so macOS opens it without an online check:
 
 ```sh
-ver=0.2.0   # change this to the version you want
-curl -fLO "https://github.com/DanielPierre2023/craft-anything/releases/download/v$ver/add-craft-cli-$ver-macos-universal.zip"
-ditto -x -k "add-craft-cli-$ver-macos-universal.zip" .
 mkdir -p ~/.local/bin
-mv "add-craft-cli-$ver-macos-universal/add-craft-cli" ~/.local/bin/
+ln -sf "/Applications/ADD Craft.app/Contents/MacOS/add-craft-cli" ~/.local/bin/add-craft-cli
+~/.local/bin/add-craft-cli --version
+```
+
+This expects the app in `/Applications`; if yours is somewhere else, put that path in
+the command (write your home folder as `$HOME`, as in `"$HOME/Applications/ADD Craft.app/…"`:
+`~` isn't expanded inside quotes). `ln -sf` replaces a `add-craft-cli` already at `~/.local/bin`, such as one from the
+zip. The link stops working if you move or rename the app; run the command again with the new
+place.
+
+You only need the separate zip to use the command line without the app. A browser download of the
+zip can stop with "Apple could not verify add-craft-cli" (a lone program can't carry its
+notarization with it, so macOS has to look it up online). A download from the terminal isn't
+checked this way, so use this instead:
+
+```sh
+ver=0.2.0   # release version
+arch=universal   # for a split release use aarch64 (Apple silicon) or x86_64 (Intel)
+curl -fLO "https://github.com/DanielPierre2023/craft-anything/releases/download/v$ver/add-craft-cli-$ver-macos-$arch.zip"
+ditto -x -k "add-craft-cli-$ver-macos-$arch.zip" .
+mkdir -p ~/.local/bin
+mv "add-craft-cli-$ver-macos-$arch/add-craft-cli" ~/.local/bin/
 ~/.local/bin/add-craft-cli --version
 ```
 
@@ -298,9 +314,9 @@ yourself, run these in Terminal (replace `<ver>` with the version and the paths 
 
 ```sh
 # The disk image: "accepted" and "source=Notarized Developer ID" mean it passed
-spctl --assess --type open --context context:primary-signature -v "add-craft-<ver>-macos-universal.dmg"
+spctl --assess --type open --context context:primary-signature -v "add-craft-<ver>-macos-<arch>.dmg"
 # The notarization ticket is attached: prints "The validate action worked!"
-xcrun stapler validate "add-craft-<ver>-macos-universal.dmg"
+xcrun stapler validate "add-craft-<ver>-macos-<arch>.dmg"
 
 # The app, after you open the disk image: the signature must verify
 codesign --verify --deep --strict --verbose=2 "/Volumes/<disk image name>/ADD Craft.app"
@@ -319,7 +335,7 @@ run the file; report it with the output and the release tag.
 | Format | x86_64 | aarch64 (ARM64) | Notes |
 |---|---|---|---|
 | AppImage | `add-craft-<ver>-linux-x86_64.AppImage` | `add-craft-<ver>-linux-aarch64.AppImage` | Runs anywhere; updates itself with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (`.zsync` files) |
-| Flatpak | `add-craft-<ver>-linux-x86_64.flatpak` | `add-craft-<ver>-linux-aarch64.flatpak` | Sandboxed, so it can't start a browser on your computer, which studying websites needs (use another package for that); `flatpak install --user <file>` |
+| Flatpak | `add-craft-<ver>-linux-x86_64.flatpak` | `add-craft-<ver>-linux-aarch64.flatpak` | Sandboxed, so it can't start a browser on your computer, which studying websites needs, or use your computer's compilers and toolchains (Rust, a C compiler, Unity or Unreal), which building needs: use another package for those; `flatpak install --user <file>` |
 | Debian/Ubuntu | `add-craft-<ver>-linux-x86_64.deb` | `add-craft-<ver>-linux-aarch64.deb` | |
 | Fedora/RHEL/openSUSE | `add-craft-<ver>-linux-x86_64.rpm` | `add-craft-<ver>-linux-aarch64.rpm` | |
 | Tarball | `add-craft-<ver>-linux-x86_64.tar.gz` | `add-craft-<ver>-linux-aarch64.tar.gz` | Unpack anywhere |
@@ -331,6 +347,9 @@ The AppImage carries the CLI too: run `<AppImage> --cli <command>` (for example
 `add-craft-cli` and run that.
 
 ### FreeBSD
+
+The current minimum supported FreeBSD version is 15.1. Current prebuilt archives
+are built against FreeBSD 15.1-STABLE; older FreeBSD versions are not supported.
 
 | Build | File |
 |---|---|
