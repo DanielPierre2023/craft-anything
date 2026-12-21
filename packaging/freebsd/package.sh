@@ -4,7 +4,8 @@
 #   $DIST/add-craft-<version>-freebsd-x86_64.tar.gz   a /usr/local-style tree:
 #       add-craft-<version>-freebsd-x86_64/{bin, share/applications, share/icons,
 #       share/metainfo, share/doc/add-craft}
-#   bin/ holds add-craft, plus add-craft-cli once apps/add-craft-cli exists.
+#   bin/ holds add-craft, plus add-craft-cli once apps/add-craft-cli exists, which also
+#   brings share/man/man1 and the bash, zsh and fish completions.
 #
 # Install by copying the tree's contents into /usr/local:
 #   tar -xzf add-craft-<version>-freebsd-x86_64.tar.gz --strip-components 1 -C /usr/local
@@ -66,6 +67,11 @@ echo "==> ADD Craft $VERSION for FreeBSD $ARCH"
 export CARGO_BUILD_JOBS="${CARGO_BUILD_JOBS:-4}"
 if [[ "$SKIP_BUILD" = 0 ]]; then
   (cd "$ROOT" && cargo build --release --locked "${CARGO_PKGS[@]}")
+  if [[ "$HAS_CLI" = 1 ]]; then
+    # Host-built even in a cross build: the example runs here, on the build VM, so it must not
+    # inherit CARGO_BUILD_TARGET (that would put an aarch64 executable under $CARGO_BUILD_TARGET/).
+    (cd "$ROOT" && env -u CARGO_BUILD_TARGET cargo build --release --locked -p add-craft-cli --example man-and-completions)
+  fi
 fi
 WORK="$CARGO_TARGET_DIR/freebsd-package"
 STAGE="$WORK/$BASENAME"
@@ -94,6 +100,27 @@ for b in "${BINS[@]}"; do
   install -m 755 "$BIN/$b" "$STAGE/bin/"
   strip "$STAGE/bin/$b" 2>/dev/null || true
 done
+# add-craft-cli's man pages and bash, zsh and fish completions (RFC-0018 rule 1.9), written from
+# its clap definition by the man-and-completions example (built apart from the binaries, so its
+# dev-dependencies' features don't reach them; a dry run uses stub files).
+if [[ "$HAS_CLI" = 1 ]]; then
+  CLI_DOCS="$WORK/cli-docs"
+  mkdir -p "$CLI_DOCS"
+  if [[ "$DRY_RUN" = 1 ]]; then
+    for f in add-craft-cli.1 add-craft-cli.bash _add-craft-cli add-craft-cli.fish; do : >"$CLI_DOCS/$f"; done
+  else
+    # Host-built (see the build above), so a cross build finds it in the host's release directory.
+    GENERATOR="$CARGO_TARGET_DIR/release/examples/man-and-completions"
+    if [[ ! -x "$GENERATOR" ]]; then echo "error: $GENERATOR is not built (env -u CARGO_BUILD_TARGET cargo build --release -p add-craft-cli --example man-and-completions)" >&2; exit 1; fi
+    "$GENERATOR" "$CLI_DOCS"
+  fi
+  mkdir -p "$STAGE/share/man/man1" "$STAGE/share/bash-completion/completions" \
+    "$STAGE/share/zsh/site-functions" "$STAGE/share/fish/vendor_completions.d"
+  for page in "$CLI_DOCS"/*.1; do install -m 644 "$page" "$STAGE/share/man/man1/"; done
+  install -m 644 "$CLI_DOCS/add-craft-cli.bash" "$STAGE/share/bash-completion/completions/add-craft-cli"
+  install -m 644 "$CLI_DOCS/_add-craft-cli" "$STAGE/share/zsh/site-functions/_add-craft-cli"
+  install -m 644 "$CLI_DOCS/add-craft-cli.fish" "$STAGE/share/fish/vendor_completions.d/add-craft-cli.fish"
+fi
 # The desktop entry, metainfo and icons are the freedesktop files Linux ships.
 install -m 644 "$LINUX/$APP_ID.desktop" "$STAGE/share/applications/$APP_ID.desktop"
 sed -e "s/@VERSION@/$VERSION/g" -e "s/@DATE@/$ADD_CRAFT_BUILD_DATE/g" \
