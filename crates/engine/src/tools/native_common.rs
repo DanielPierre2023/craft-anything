@@ -8,7 +8,7 @@ use crate::tool::{CancelToken, Ctx, Progress, ProgressFn, ToolOutput};
 use add_craft_analysis::native::Report;
 use add_craft_disasm::{Control, DisasmError, Function, Image, Limits, Program};
 use add_craft_evidence::{Coverage, ErrorCode, EvidenceBuilder, ToolError};
-use add_craft_formats::Arch;
+use add_craft_formats::{Arch, Binary};
 use serde_json::Value;
 use std::collections::BTreeMap;
 use std::sync::Arc;
@@ -165,6 +165,11 @@ pub fn page<T: serde::Serialize>(items: &[T], offset: usize, limit: usize) -> (V
     (slice, cov)
 }
 
+/// What couldn't be read of the imports or exports the parser took from the symbol table.
+pub fn unread_symbols(b: &Binary, list: &str) -> Vec<String> {
+    b.warnings.iter().filter(|w| w.strip_prefix(list).is_some_and(|rest| rest.starts_with(": "))).cloned().collect()
+}
+
 /// Start an evidence record about the active target.
 pub fn ev(ctx: &Ctx<'_>, op: &str, params: Value) -> Result<EvidenceBuilder, ToolError> {
     Ok(super::evidence_for_active(ctx.session, op)?.params(params))
@@ -183,6 +188,15 @@ pub fn report_evidence_with(ctx: &Ctx<'_>, op: &str, params: Value, r: Report, c
 /// `cov`, downgraded to partial when function discovery hit a cap (the list it pages is incomplete).
 pub fn program_coverage(prog: &add_craft_disasm::Program, mut cov: Coverage) -> Coverage {
     if prog.discovery_capped() {
+        cov.status = add_craft_evidence::CoverageStatus::Partial;
+    }
+    cov
+}
+
+/// `n` instructions, or what they do, of `f`: partial when some of the function couldn't be read.
+pub fn function_coverage(f: &Function, n: usize) -> Coverage {
+    let mut cov = Coverage::complete(n as u64);
+    if f.undecoded > 0 {
         cov.status = add_craft_evidence::CoverageStatus::Partial;
     }
     cov

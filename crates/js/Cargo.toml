@@ -3,6 +3,7 @@ name = "add-craft-js"
 description = "JavaScript, Electron and web-bundle analysis for ADD Craft"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 publish = false
 
