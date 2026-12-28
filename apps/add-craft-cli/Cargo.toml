@@ -3,6 +3,7 @@ name = "add-craft-cli"
 description = "ADD Craft on the command line: every tool, the MCP server, setup and doctor"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 publish = false
 

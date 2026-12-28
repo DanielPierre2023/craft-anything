@@ -3,6 +3,7 @@ name = "add-craft-testkit"
 description = "Test helpers and synthetic sample builders for ADD Craft"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 
 publish = false

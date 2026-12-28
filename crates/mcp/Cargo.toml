@@ -3,6 +3,7 @@ name = "add-craft-mcp"
 description = "The ADD Craft MCP server"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 publish = false
 
